@@ -403999,3 +403999,1003 @@ INV413997,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group 
 INV413998,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,81896.47,2029-11-20,Civil infrastructure services,3665,169,154,15,0
 INV413999,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,73886.75,2027-03-18,Graffiti management and pressure cleaning services,3668,144,144,0,0
 INV414000,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,249570.52,2028-05-08,Street cleaning,3669,114,114,0,0
+INV414001,['ContractNumber'],"['Provider', 'InvoiceAmount']",National Protective Services Pty Ltd,11034.61,2027-08-04,Integrated security services,3686,148,148,0,0
+INV414002,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,22318.47,2025-02-19,Civil infrastructure services,3665,124,124,0,0
+INV414003,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,40073.19,2028-06-26,Street cleaning,3669,144,144,0,0
+INV414004,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,131623.28,2026-09-13,Tree management maintenance services,3678,144,144,0,0
+INV414005,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2026-06-30,Waste management services,3556,193,178,15,0
+INV414006,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,100000.0,2025-10-23,Building cleaning services,3634,178,178,0,0
+INV414007,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,190551.06,2028-12-05,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414008,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,91062.4,2025-04-07,Waste management services,3556,144,144,0,0
+INV414009,['ContractNumber'],['InvoiceDate'],National Protective Services Pty Ltd,191724.65,2025-04-29,Integrated security services,3686,120,120,0,0
+INV414010,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,,2028-02-29,Street cleaning,3669,229,229,0,0
+INV414011,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,,2026-08-24,Tree management maintenance services,3678,229,229,0,0
+INV414012,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,99824.62,2025-11-18,Waste management services,3556,144,144,0,0
+INV414013,['ContractNumber'],['InvoiceDate'],Cleanaway Waste Management Limited,2281.69,2025-05-13,Waste management services, ,130,120,10,0
+INV414014,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,15920.36,2026-07-17,Management of Active Melbourne recreation facilities,3615,154,154,0,0
+INV414015,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,0.0,2027-11-24,Graffiti management and pressure cleaning services,3668,185,178,0,7
+INV414016,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2026-02-15,Street cleaning,3669,178,178,0,0
+INV414017,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,149768.09,2027-08-02,Tree management maintenance services,3678,148,148,0,0
+INV414018,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,187177.99,2025-09-14,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414019,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,100663.29,2026-11-14,Civil infrastructure services,3665,114,114,0,0
+INV414020,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,3945.25,2029-03-23,Tree management maintenance services,3678,149,144,5,0
+INV414021,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Cleanaway Waste Management Limited,179347.22,2029-01-16,Waste management services,3556,227,212,15,0
+INV414022,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Spotless Facility Services Pty Ltd,165454.0,2029-03-04,Street cleaning,3669,183,178,5,0
+INV414023,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2026-05-15,Vehicle tow away and impound services,3585,178,178,0,0
+INV414024,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,226008.45,2028-02-24,Building cleaning services,3634,135,120,15,0
+INV414025,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,192616.67,2027-10-09,Tree management maintenance services,3678,144,144,0,0
+INV414026,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,58972.81,2029-12-17,Open spaces management - region 1,3676,193,178,15,0
+INV414027,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,48376.47,2026-11-17,Civil infrastructure services,3665,114,114,0,0
+INV414028,['ContractNumber'],['Provider'],National Protective Services Pty Ltd,114066.89,2027-02-18,Integrated security services,3686,114,114,0,0
+INV414029,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,198824.1,2028-01-17,Building maintenance services,3630,135,120,15,0
+INV414030,['ContractNumber'],['InvoiceDate'],Showtime Event Group Pty Ltd,216710.34,2028-03-06,Melbourne Town Hall venue management,3670,120,120,0,0
+INV414031,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-04-13,Open spaces management - region 1,3676,178,178,0,0
+INV414032,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,84175.39,2026-06-30,Parking technology services,3623,159,144,15,0
+INV414033,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,223728.9,2028-12-30,Parking technology services,3623,159,144,15,0
+INV414034,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Reino International Pty Ltd T/A Duncan Solutions,103862.64,2028-11-28,Parking technology services,3623,227,212,15,0
+INV414035,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,200000.0,2025-07-11,Building maintenance services,3630,148,148,0,0
+INV414036,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,172542.6,2029-06-10,Waste management services,3556,159,144,15,0
+INV414037,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2026-03-24,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414038,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,166747.43,2025-03-18,Waste management services,3556,178,178,0,0
+INV414039,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,6693.94,2026-04-22,Civil infrastructure services,3665,178,178,0,0
+INV414040,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,42315.13,2025-11-16,Waste management services,3556,148,148,0,0
+INV414041,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,200000.0,2025-02-21,Parking technology services,3623,178,178,0,0
+INV414042,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,200000.0,2026-02-01,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414043,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,109363.71,2029-05-18,Open spaces management - region 2,3677,193,178,15,0
+INV414044,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,91202.27,2027-03-01,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414045,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,95689.01,2029-09-06,Open spaces management - region 1,3676,135,120,15,0
+INV414046,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,200000.0,2027-11-09,Waste management services,3556,163,148,15,0
+INV414047,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-08-29,Tree management maintenance services,3678,154,154,0,0
+INV414048,['ContractNumber'],['Provider'],SERCO,116980.37,2026-11-22,Open spaces management - region 2,3677,114,114,0,0
+INV414049,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,31949.96,2025-06-30,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414050,"['InvoiceDate', 'ContractNumber']",['Provider'],Showtime Event Group Pty Ltd,228140.99,,Melbourne Town Hall venue management,3670,189,189,0,0
+INV414051,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,221207.99,2028-06-06,Graffiti management and pressure cleaning services, ,188,178,10,0
+INV414052,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2029-06-04,Tree management maintenance services,3678,193,178,15,0
+INV414053,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,201681.59,2028-01-02,Waste management services,3556,169,154,15,0
+INV414054,"['InvoiceDate', 'ContractNumber']",[],Showtime Event Group Pty Ltd,48885.7,,Melbourne Town Hall venue management,3670,169,169,0,0
+INV414055,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,137548.58,2029-04-16,Graffiti management and pressure cleaning services,3668,159,144,15,0
+INV414056,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,8664.28,2029-05-15,Open spaces management - region 2,3677,193,178,15,0
+INV414057,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,87611.87,2026-08-20,Waste management services,3556,193,178,15,0
+INV414058,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,123053.53,2028-04-30,Waste management services,3556,193,178,15,0
+INV414059,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,82183.87,2026-08-12,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414060,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2027-10-10,Civil infrastructure services, ,188,178,10,0
+INV414061,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,50772.7,2029-08-29,Integrated security services,3686,159,144,15,0
+INV414062,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,110627.33,2027-12-30,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414063,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2027-03-16,Vehicle tow away and impound services,3585,193,178,15,0
+INV414064,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,82116.93,2025-02-23,Waste management services,3556,144,144,0,0
+INV414065,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,59998.62,2029-08-11,Integrated security services,3686,193,178,15,0
+INV414066,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,138621.47,2027-05-19,Vehicle tow away and impound services,3585,159,144,15,0
+INV414067,['ContractNumber'],['InvoiceDate'],Showtime Event Group Pty Ltd,34446.76,2027-04-24,Melbourne Town Hall venue management,3670,120,120,0,0
+INV414068,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,,2026-04-03,Integrated security services, ,239,229,10,0
+INV414069,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,76997.69,2027-12-24,Building cleaning services,3634,193,178,15,0
+INV414070,['ContractNumber'],['InvoiceAmount'],Nationwide Towing Services,43919.47,2027-05-28,Vehicle tow away and impound services,3585,139,124,15,0
+INV414071,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,200000.0,2027-11-27,Open spaces management - region 2,3677,154,154,0,0
+INV414072,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,87288.27,2027-02-12,Tree management maintenance services,3678,120,120,0,0
+INV414073,['ContractNumber'],['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,176925.82,2025-09-11,Management of Active Melbourne recreation facilities,3615,120,120,0,0
+INV414074,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,88178.74,2027-11-01,Melbourne Town Hall venue management, ,164,154,10,0
+INV414075,['ContractNumber'],['Provider'],National Protective Services Pty Ltd,81461.07,2026-11-15,Integrated security services, ,124,114,10,0
+INV414076,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,119927.27,2028-01-19,Parking technology services,3623,163,148,15,0
+INV414077,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,3225.84,2027-11-24,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414078,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,208465.93,2025-11-13,Integrated security services,3686,154,154,0,0
+INV414079,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,194787.62,2028-12-08,Waste management services,3556,169,154,15,0
+INV414080,['ContractNumber'],['Provider'],Reino International Pty Ltd T/A Duncan Solutions,207580.07,2025-07-03,Parking technology services,3623,114,114,0,0
+INV414081,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,213488.03,2025-05-19,Integrated security services,3686,178,178,0,0
+INV414082,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,177649.46,2029-08-09,Tree management maintenance services,3678,193,178,15,0
+INV414083,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,198503.5,2027-03-29,Tree management maintenance services,3678,178,178,0,0
+INV414084,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,140971.39,2027-05-27,Open spaces management - region 1,3676,178,178,0,0
+INV414085,['ContractNumber'],[],SERCO,105840.94,2028-07-30,Open spaces management - region 2,3677,94,94,0,0
+INV414086,['ContractNumber'],['Provider'],Showtime Event Group Pty Ltd,211283.66,2027-03-11,Melbourne Town Hall venue management,3670,114,114,0,0
+INV414087,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,37354.6,2027-11-25,Open spaces management - region 1,3676,154,154,0,0
+INV414088,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,115020.17,2029-11-26,Waste management services,3556,193,178,15,0
+INV414089,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,42566.03,2028-12-20,Civil infrastructure services,3665,159,144,15,0
+INV414090,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2029-06-29,Open spaces management - region 1,3676,193,178,15,0
+INV414091,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,43379.55,2028-11-15,Vehicle tow away and impound services,3585,159,144,15,0
+INV414092,['ContractNumber'],"['Provider', 'InvoiceAmount']",Spotless Facility Services Pty Ltd,100000.0,2026-06-19,Street cleaning,3669,148,148,0,0
+INV414093,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,181186.68,2026-09-04,Open spaces management - region 1,3676,178,178,0,0
+INV414094,['ContractNumber'],['ContractTitle'],Citywide Service Solutions Pty Ltd,179811.48,2028-07-24,Open spaces management - region 1,3676,124,124,0,0
+INV414095,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,204450.27,2028-01-01,Open spaces management - region 1,3676,178,178,0,0
+INV414096,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,103510.73,2029-06-04,Tree management maintenance services,3678,163,148,15,0
+INV414097,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2029-05-05,Open spaces management - region 1,3676,176,154,15,7
+INV414098,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,223911.12,2028-05-15,Vehicle tow away and impound services,3585,193,178,15,0
+INV414099,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",SERCO,0.0,2027-10-18,Open spaces management - region 2,3677,219,212,0,7
+INV414100,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,138899.87,2028-09-06,Street cleaning,3669,144,144,0,0
+INV414101,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2025-03-29,Building maintenance services,3630,178,178,0,0
+INV414102,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,200000.0,2028-04-04,Building maintenance services,3630,163,148,15,0
+INV414103,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,168599.61,2027-11-21,Street cleaning,3669,178,178,0,0
+INV414104,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,147553.01,2026-01-31,Waste management services,3556,183,178,5,0
+INV414105,['ContractNumber'],[],Citywide Service Solutions Pty Ltd,225300.36,2029-06-10,Open spaces management - region 1,3676,109,94,15,0
+INV414106,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,0.0,2026-02-23,Building maintenance services,3630,161,154,0,7
+INV414107,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,200000.0,2029-10-08,Building maintenance services,3630,193,178,15,0
+INV414108,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,0.0,2026-12-13,Waste management services,3556,176,154,15,7
+INV414109,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,163301.21,2028-10-03,Tree management maintenance services,3678,144,144,0,0
+INV414110,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,111269.25,2029-07-18,Building maintenance services,3630,169,154,15,0
+INV414111,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,15815.25,2029-06-20,Civil infrastructure services,3665,159,144,15,0
+INV414112,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,45734.59,2029-10-26,Tree management maintenance services,3678,139,124,15,0
+INV414113,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,238942.24,2029-09-01,Parking technology services,3623,159,144,15,0
+INV414114,['ContractNumber'],"['InvoiceDate', 'ContractTitle']",Showtime Event Group Pty Ltd,89740.52,2027-01-22,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414115,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,182993.05,2027-03-02,Melbourne Town Hall venue management, ,154,144,10,0
+INV414116,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2028-03-07,Vehicle tow away and impound services,3585,193,178,15,0
+INV414117,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,23147.04,2028-08-04,Building cleaning services, ,130,120,10,0
+INV414118,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,143908.19,2026-10-06,Vehicle tow away and impound services,3585,183,178,5,0
+INV414119,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,195516.88,2028-01-20,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414120,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,0.0,2027-09-29,Vehicle tow away and impound services,3585,200,178,15,7
+INV414121,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,150158.89,2027-08-09,Street cleaning,3669,114,114,0,0
+INV414122,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,200155.62,2029-09-28,Melbourne Town Hall venue management,3670,159,144,15,0
+INV414123,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,215979.7,2029-12-19,Building cleaning services,3634,159,144,15,0
+INV414124,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,187146.1,2025-04-07,Street cleaning,3669,178,178,0,0
+INV414125,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,100429.56,2027-03-30,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414126,['ContractNumber'],[],Reino International Pty Ltd T/A Duncan Solutions,109683.51,2027-03-02,Parking technology services,3623,109,94,15,0
+INV414127,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,232249.99,2027-03-06,Building cleaning services,3634,135,120,15,0
+INV414128,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,89488.01,2029-08-29,Civil infrastructure services, ,154,144,10,0
+INV414129,['ContractNumber'],['InvoiceDate'],Nationwide Towing Services,82890.38,2028-04-02,Vehicle tow away and impound services,3585,135,120,15,0
+INV414130,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,131463.93,2026-07-30,Integrated security services,3686,144,144,0,0
+INV414131,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,16194.39,,Parking technology services,3623,223,223,0,0
+INV414132,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Victorian YMCA Community Programming Pty Ltd,185721.09,2027-03-06,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414133,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,30627.12,2026-11-17,Vehicle tow away and impound services,3585,159,144,15,0
+INV414134,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,132984.7,2028-03-29,Vehicle tow away and impound services,3585,193,178,15,0
+INV414135,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,199239.46,2026-11-17,Vehicle tow away and impound services,3585,193,178,15,0
+INV414136,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,162274.53,2028-12-19,Integrated security services,3686,193,178,15,0
+INV414137,['ContractNumber'],['Provider'],Nationwide Towing Services,127459.64,2025-11-13,Vehicle tow away and impound services, ,124,114,10,0
+INV414138,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,19924.92,2029-05-01,Melbourne Town Hall venue management, ,164,154,10,0
+INV414139,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,119680.55,2025-06-12,Integrated security services,3686,144,144,0,0
+INV414140,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,107375.99,2027-07-17,Vehicle tow away and impound services,3585,193,178,15,0
+INV414141,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,58521.03,2028-08-21,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414142,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,138140.67,2028-11-20,Street cleaning,3669,178,178,0,0
+INV414143,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,45886.36,2025-06-21,Open spaces management - region 1,3676,178,178,0,0
+INV414144,['ContractNumber'],['Provider'],Calcorp Services Pty Ltd,115119.49,2028-09-29,Graffiti management and pressure cleaning services,3668,114,114,0,0
+INV414145,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2028-04-12,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414146,['ContractNumber'],"['Provider', 'InvoiceAmount']",SERCO,166568.54,2027-12-01,Open spaces management - region 2,3677,148,148,0,0
+INV414147,['ContractNumber'],['InvoiceDate'],Reino International Pty Ltd T/A Duncan Solutions,17623.83,2025-02-08,Parking technology services,3623,120,120,0,0
+INV414148,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,249638.07,2026-11-08,Civil infrastructure services,3665,148,148,0,0
+INV414149,['ContractNumber'],['InvoiceDate'],Calcorp Services Pty Ltd,249503.93,2028-10-22,Graffiti management and pressure cleaning services,3668,120,120,0,0
+INV414150,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,94105.83,2028-02-29,Open spaces management - region 2,3677,144,144,0,0
+INV414151,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,133498.75,2029-12-04,Vehicle tow away and impound services,3585,193,178,15,0
+INV414152,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,183682.86,2025-10-22,Civil infrastructure services,3665,114,114,0,0
+INV414153,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2026-01-10,Vehicle tow away and impound services,3585,178,178,0,0
+INV414154,['ContractNumber'],['InvoiceAmount'],Nationwide Towing Services,173258.92,2029-01-01,Vehicle tow away and impound services,3585,139,124,15,0
+INV414155,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,18256.46,2025-03-05,Building cleaning services,3634,144,144,0,0
+INV414156,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,213132.53,2026-12-11,Tree management maintenance services,3678,178,178,0,0
+INV414157,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,0.0,2026-06-15,Vehicle tow away and impound services,3585,185,178,0,7
+INV414158,['ContractNumber'],['InvoiceDate'],Cleanaway Waste Management Limited,193164.94,2026-01-26,Waste management services,3556,125,120,5,0
+INV414159,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,210026.16,2027-07-03,Vehicle tow away and impound services,3585,159,144,15,0
+INV414160,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,113052.38,2029-09-08,Tree management maintenance services,3678,135,120,15,0
+INV414161,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,232069.59,2027-12-19,Open spaces management - region 1,3676,144,144,0,0
+INV414162,['ContractNumber'],"['Provider', 'InvoiceAmount']",Calcorp Services Pty Ltd,233655.11,2028-05-15,Graffiti management and pressure cleaning services,3668,148,148,0,0
+INV414163,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,144252.48,2029-09-23,Waste management services,3556,159,144,15,0
+INV414164,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2025-12-21,Street cleaning,3669,154,154,0,0
+INV414165,['ContractNumber'],['InvoiceAmount'],SERCO,140227.12,2029-08-22,Open spaces management - region 2,3677,139,124,15,0
+INV414166,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",National Protective Services Pty Ltd,130830.58,2025-11-03,Integrated security services,3686,178,178,0,0
+INV414167,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,200000.0,2029-10-24,Building maintenance services,3630,193,178,15,0
+INV414168,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,100000.0,2028-03-03,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414169,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,176375.0,2027-09-25,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414170,['ContractNumber'],['InvoiceDate'],SERCO,29992.54,2025-01-18,Open spaces management - region 2,3677,120,120,0,0
+INV414171,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,0.0,2029-08-06,Waste management services,3556,170,148,15,7
+INV414172,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,47487.81,2026-05-17,Parking technology services,3623,159,144,15,0
+INV414173,['ContractNumber'],['Provider'],Programmed Facility Management Pty Ltd,240314.01,2027-12-05,Building maintenance services,3630,129,114,15,0
+INV414174,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,192210.21,2027-09-07,Open spaces management - region 1,3676,148,148,0,0
+INV414175,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,99158.82,2026-03-12,Tree management maintenance services,3678,120,120,0,0
+INV414176,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,110388.73,2025-10-03,Open spaces management - region 1,3676,178,178,0,0
+INV414177,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,105862.22,2027-11-29,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414178,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,64221.42,2028-10-27,Parking technology services,3623,193,178,15,0
+INV414179,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Showtime Event Group Pty Ltd,141524.04,2026-05-05,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414180,['ContractNumber'],['InvoiceDate'],Showtime Event Group Pty Ltd,185194.51,2027-01-20,Melbourne Town Hall venue management,3670,120,120,0,0
+INV414181,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2025-09-22,Waste management services,3556,178,178,0,0
+INV414182,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2029-05-17,Street cleaning,3669,193,178,15,0
+INV414183,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,100000.0,2026-06-18,Civil infrastructure services,3665,212,212,0,0
+INV414184,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-09-24,Tree management maintenance services,3678,178,178,0,0
+INV414185,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2027-09-29,Building maintenance services,3630,193,178,15,0
+INV414186,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,152142.06,2029-11-27,Civil infrastructure services,3665,193,178,15,0
+INV414187,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2025-07-08,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414188,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,177016.42,2027-09-05,Open spaces management - region 1,3676,178,178,0,0
+INV414189,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,200000.0,2026-10-17,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414190,['ContractNumber'],"['Provider', 'InvoiceAmount']",Spotless Facility Services Pty Ltd,19667.84,2028-12-11,Street cleaning,3669,148,148,0,0
+INV414191,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,77719.77,2026-12-27,Waste management services,3556,159,144,15,0
+INV414192,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,50886.13,2027-08-25,Street cleaning,3669,144,144,0,0
+INV414193,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,107693.82,2026-07-17,Street cleaning,3669,178,178,0,0
+INV414194,"['InvoiceAmount', 'ContractNumber']",['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,,2029-05-14,Management of Active Melbourne recreation facilities,3615,220,205,15,0
+INV414195,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,18798.73,2025-12-14,Waste management services,3556,178,178,0,0
+INV414196,['ContractNumber'],['InvoiceDate'],Cleanaway Waste Management Limited,135889.08,2026-05-08,Waste management services,3556,135,120,15,0
+INV414197,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,133232.98,2029-08-18,Tree management maintenance services,3678,135,120,15,0
+INV414198,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,174188.06,2026-05-14,Street cleaning,3669,178,178,0,0
+INV414199,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,14200.25,2027-12-16,Open spaces management - region 1,3676,144,144,0,0
+INV414200,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2026-06-30,Building cleaning services,3634,183,178,5,0
+INV414201,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,35501.44,2028-11-20,Tree management maintenance services,3678,120,120,0,0
+INV414202,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Cleanaway Waste Management Limited,20644.29,2027-07-12,Waste management services,3556,193,178,15,0
+INV414203,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2028-06-08,Open spaces management - region 2,3677,178,178,0,0
+INV414204,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,111613.54,2028-07-08,Tree management maintenance services,3678,154,154,0,0
+INV414205,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,18384.07,2025-12-31,Building maintenance services, ,154,144,10,0
+INV414206,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,180228.29,2029-03-24,Building cleaning services,3634,193,178,15,0
+INV414207,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,74127.37,2025-10-24,Tree management maintenance services,3678,144,144,0,0
+INV414208,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,91478.52,2027-02-11,Parking technology services,3623,163,148,15,0
+INV414209,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,186941.95,2027-09-25,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414210,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,158688.52,2026-01-02,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414211,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,16945.8,2029-04-16,Integrated security services,3686,193,178,15,0
+INV414212,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,209432.06,2026-09-05,Tree management maintenance services,3678,144,144,0,0
+INV414213,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100440.21,2028-04-21,Street cleaning,3669,144,144,0,0
+INV414214,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,49860.22,2029-01-31,Vehicle tow away and impound services,3585,169,154,15,0
+INV414215,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,100000.0,2028-05-28,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414216,['ContractNumber'],['InvoiceAmount'],Spotless Facility Services Pty Ltd,249977.28,2026-09-27,Street cleaning,3669,124,124,0,0
+INV414217,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,213963.87,2027-10-13,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414218,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,176804.31,2026-08-19,Tree management maintenance services,3678,154,154,0,0
+INV414219,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,99856.19,2028-12-11,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414220,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,166877.23,2028-11-07,Open spaces management - region 1, ,188,178,10,0
+INV414221,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,124475.06,2029-03-27,Vehicle tow away and impound services,3585,169,154,15,0
+INV414222,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,225245.2,2027-04-19,Open spaces management - region 1,3676,178,178,0,0
+INV414223,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,159017.0,2028-01-04,Management of Active Melbourne recreation facilities,3615,163,148,15,0
+INV414224,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,83873.52,2026-06-24,Building cleaning services,3634,183,178,5,0
+INV414225,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,100000.0,2025-04-01,Building maintenance services,3630,148,148,0,0
+INV414226,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,180689.57,2026-08-15,Waste management services,3556,159,144,15,0
+INV414227,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,100000.0,2029-03-06,Management of Active Melbourne recreation facilities, ,158,148,10,0
+INV414228,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,100000.0,2025-12-27,Parking technology services,3623,178,178,0,0
+INV414229,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,213401.24,2028-01-28,Waste management services,3556,169,154,15,0
+INV414230,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,126808.13,2025-07-01,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414231,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,206897.97,2026-11-06,Tree management maintenance services,3678,178,178,0,0
+INV414232,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,16161.5,2025-06-28,Street cleaning,3669,114,114,0,0
+INV414233,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,102201.59,2026-11-16,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414234,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,196097.34,2027-02-24,Parking technology services,3623,159,144,15,0
+INV414235,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,100000.0,2025-01-06,Parking technology services,3623,148,148,0,0
+INV414236,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,198403.4,2029-08-26,Building maintenance services,3630,193,178,15,0
+INV414237,['ContractNumber'],['Provider'],Programmed Facility Management Pty Ltd,131781.38,2026-03-24,Building maintenance services,3630,114,114,0,0
+INV414238,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2028-04-01,Waste management services,3556,193,178,15,0
+INV414239,['ContractNumber'],[],SERCO,26451.72,2025-06-11,Open spaces management - region 2,3677,94,94,0,0
+INV414240,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,163919.63,2026-01-11,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414241,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,102822.03,2027-05-03,Building cleaning services,3634,159,144,15,0
+INV414242,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,200000.0,2027-09-20,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414243,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,103338.95,2025-06-11,Tree management maintenance services,3678,114,114,0,0
+INV414244,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,118864.78,2028-08-16,Open spaces management - region 2,3677,144,144,0,0
+INV414245,['ContractNumber'],['InvoiceDate'],SERCO,31913.9,2025-11-21,Open spaces management - region 2,3677,120,120,0,0
+INV414246,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,147728.22,2029-10-31,Vehicle tow away and impound services,3585,159,144,15,0
+INV414247,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,192171.73,2027-05-20,Integrated security services, ,188,178,10,0
+INV414248,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,85667.32,2026-12-24,Vehicle tow away and impound services, ,164,154,10,0
+INV414249,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,200000.0,2025-07-06,Open spaces management - region 2,3677,154,154,0,0
+INV414250,['ContractNumber'],[],Menzies International (Aust) Pty Ltd,246560.19,2028-05-05,Building cleaning services, ,104,94,10,0
+INV414251,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,192191.66,2027-03-30,Building maintenance services, ,188,178,10,0
+INV414252,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,11953.24,2028-09-17,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414253,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,7392.3,2029-07-20,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414254,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,0.0,2025-07-09,Melbourne Town Hall venue management,3670,185,178,0,7
+INV414255,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,135631.27,2028-06-12,Integrated security services,3686,193,178,15,0
+INV414256,['ContractNumber'],['InvoiceDate'],SERCO,225879.28,2027-07-21,Open spaces management - region 2,3677,120,120,0,0
+INV414257,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,92433.43,2025-06-03,Building cleaning services,3634,154,154,0,0
+INV414258,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2025-09-03,Open spaces management - region 2,3677,178,178,0,0
+INV414259,['ContractNumber'],"['Provider', 'InvoiceAmount']",Menzies International (Aust) Pty Ltd,117951.64,2028-10-17,Building cleaning services, ,158,148,10,0
+INV414260,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,7878.33,2027-04-18,Management of Active Melbourne recreation facilities,3615,153,148,5,0
+INV414261,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,108451.66,2028-05-16,Waste management services,3556,193,178,15,0
+INV414262,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,184731.43,2027-11-24,Tree management maintenance services,3678,120,120,0,0
+INV414263,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,159050.55,2028-06-14,Parking technology services,3623,159,144,15,0
+INV414264,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,230257.35,2027-05-30,Civil infrastructure services,3665,178,178,0,0
+INV414265,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,191116.39,2027-08-06,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414266,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,192128.87,2027-09-15,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414267,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,128860.99,2028-02-21,Building maintenance services,3630,159,144,15,0
+INV414268,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,147360.65,2028-01-17,Building maintenance services,3630,169,154,15,0
+INV414269,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,195288.32,2027-06-03,Management of Active Melbourne recreation facilities,3615,159,154,5,0
+INV414270,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,109244.74,2025-07-14,Street cleaning,3669,114,114,0,0
+INV414271,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,26668.61,2025-09-22,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414272,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,161817.83,2026-09-26,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414273,['ContractNumber'],['InvoiceAmount'],National Protective Services Pty Ltd,60273.33,2026-08-31,Integrated security services,3686,124,124,0,0
+INV414274,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,243860.4,2028-12-30,Street cleaning,3669,144,144,0,0
+INV414275,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,37209.31,2025-10-17,Integrated security services,3686,144,144,0,0
+INV414276,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,173648.35,2025-10-02,Open spaces management - region 1,3676,120,120,0,0
+INV414277,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,221244.61,2025-07-10,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414278,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,200012.27,2026-01-04,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414279,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,100000.0,2026-11-28,Integrated security services,3686,154,154,0,0
+INV414280,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2026-03-31,Melbourne Town Hall venue management, ,188,178,10,0
+INV414281,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Victorian YMCA Community Programming Pty Ltd,245733.59,2026-04-11,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414282,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2029-01-05,Vehicle tow away and impound services,3585,169,154,15,0
+INV414283,['ContractNumber'],['InvoiceDate'],Nationwide Towing Services,33377.96,2025-05-29,Vehicle tow away and impound services,3585,120,120,0,0
+INV414284,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,140176.73,2027-01-01,Open spaces management - region 2,3677,144,144,0,0
+INV414285,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,142640.64,2025-09-13,Waste management services,3556,178,178,0,0
+INV414286,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,200000.0,2027-09-15,Waste management services,3556,169,154,15,0
+INV414287,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,,2025-04-17,Graffiti management and pressure cleaning services,3668,229,229,0,0
+INV414288,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,0.0,2027-11-01,Building cleaning services,3634,200,178,15,7
+INV414289,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,187379.58,2026-11-30,Tree management maintenance services,3678,124,124,0,0
+INV414290,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,0.0,2026-12-19,Waste management services,3556,176,154,15,7
+INV414291,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,203108.83,2025-09-16,Integrated security services,3686,178,178,0,0
+INV414292,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2025-10-12,Vehicle tow away and impound services,3585,178,178,0,0
+INV414293,['ContractNumber'],['InvoiceDate'],SERCO,228053.72,2027-07-11,Open spaces management - region 2,3677,120,120,0,0
+INV414294,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,123534.17,2027-06-13,Parking technology services,3623,169,154,15,0
+INV414295,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,184502.97,2025-03-15,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414296,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,159153.03,2029-07-11,Parking technology services,3623,193,178,15,0
+INV414297,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,0.0,2026-11-13,Parking technology services,3623,176,154,15,7
+INV414298,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,24144.81,2027-10-16,Open spaces management - region 2,3677,154,154,0,0
+INV414299,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,111254.31,2026-02-15,Open spaces management - region 2,3677,144,144,0,0
+INV414300,['ContractNumber'],['InvoiceDate'],Nationwide Towing Services,36545.46,2026-03-23,Vehicle tow away and impound services,3585,120,120,0,0
+INV414301,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,205768.95,2027-06-18,Parking technology services, ,164,154,10,0
+INV414302,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,200000.0,2028-11-06,Management of Active Melbourne recreation facilities, ,164,154,10,0
+INV414303,['ContractNumber'],['InvoiceDate'],National Protective Services Pty Ltd,94710.66,2027-07-02,Integrated security services,3686,120,120,0,0
+INV414304,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,207161.69,2029-11-04,Integrated security services,3686,159,144,15,0
+INV414305,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,0.0,2028-08-25,Management of Active Melbourne recreation facilities,3615,200,178,15,7
+INV414306,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,198874.65,2027-09-23,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414307,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,223958.98,2029-03-22,Parking technology services,3623,159,144,15,0
+INV414308,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,233730.37,2029-08-10,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414309,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Nationwide Towing Services,97782.37,2027-02-04,Vehicle tow away and impound services,3585,193,178,15,0
+INV414310,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,100000.0,2026-03-29,Management of Active Melbourne recreation facilities,3615,148,148,0,0
+INV414311,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,172221.98,2025-07-09,Waste management services,3556,154,154,0,0
+INV414312,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,100000.0,2028-11-30,Parking technology services,3623,193,178,15,0
+INV414313,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",Calcorp Services Pty Ltd,184403.19,,Graffiti management and pressure cleaning services,3668,223,223,0,0
+INV414314,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2025-10-08,Street cleaning,3669,178,178,0,0
+INV414315,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,158478.44,2028-03-08,Parking technology services,3623,169,154,15,0
+INV414316,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,51127.76,2027-12-08,Integrated security services,3686,178,178,0,0
+INV414317,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,215868.52,2029-05-14,Civil infrastructure services,3665,193,178,15,0
+INV414318,['ContractNumber'],['InvoiceDate'],Reino International Pty Ltd T/A Duncan Solutions,216097.01,2027-04-18,Parking technology services,3623,135,120,15,0
+INV414319,['ContractNumber'],['InvoiceDate'],Showtime Event Group Pty Ltd,63213.0,2029-06-28,Melbourne Town Hall venue management,3670,125,120,5,0
+INV414320,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,220714.7,2027-12-29,Building maintenance services,3630,193,178,15,0
+INV414321,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,83363.23,2029-03-16,Open spaces management - region 2,3677,159,154,5,0
+INV414322,['ContractNumber'],['InvoiceAmount'],SERCO,0.0,2028-09-02,Open spaces management - region 2,3677,131,124,0,7
+INV414323,['ContractNumber'],['Provider'],Reino International Pty Ltd T/A Duncan Solutions,175257.65,2027-11-12,Parking technology services,3623,129,114,15,0
+INV414324,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,51695.09,2026-04-03,Waste management services,3556,193,178,15,0
+INV414325,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,175097.32,2028-10-13,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414326,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,,2027-03-29,Parking technology services, ,239,229,10,0
+INV414327,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,100000.0,2028-01-19,Building cleaning services,3634,169,154,15,0
+INV414328,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2029-04-20,Open spaces management - region 1,3676,169,154,15,0
+INV414329,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,236656.18,2026-02-08,Civil infrastructure services,3665,114,114,0,0
+INV414330,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,164097.78,2026-07-04,Tree management maintenance services,3678,178,178,0,0
+INV414331,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,237318.84,2029-09-20,Tree management maintenance services,3678,193,178,15,0
+INV414332,['ContractNumber'],['InvoiceDate'],Spotless Facility Services Pty Ltd,214190.63,2027-03-01,Street cleaning,3669,120,120,0,0
+INV414333,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,225749.25,2026-10-31,Integrated security services,3686,144,144,0,0
+INV414334,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,61639.55,2027-06-15,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414335,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,106743.52,2027-09-25,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414336,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,92472.25,2027-11-26,Tree management maintenance services,3678,114,114,0,0
+INV414337,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,132080.11,2027-04-23,Street cleaning,3669,178,178,0,0
+INV414338,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,97193.39,2025-03-04,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414339,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,244717.82,2026-01-19,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414340,['ContractNumber'],"['Provider', 'InvoiceAmount']",Spotless Facility Services Pty Ltd,197061.14,2026-12-24,Street cleaning,3669,148,148,0,0
+INV414341,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,168345.28,2027-08-19,Parking technology services,3623,193,178,15,0
+INV414342,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,161761.51,2028-10-08,Open spaces management - region 2,3677,178,178,0,0
+INV414343,['ContractNumber'],['InvoiceDate'],National Protective Services Pty Ltd,242607.89,2025-01-12,Integrated security services,3686,120,120,0,0
+INV414344,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,187078.86,2027-02-06,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414345,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,219372.58,2026-03-14,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414346,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,113006.81,2026-01-23,Building cleaning services,3634,178,178,0,0
+INV414347,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,6709.0,2028-04-03,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414348,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,64942.75,2028-10-29,Parking technology services,3623,169,154,15,0
+INV414349,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,55369.1,2029-05-21,Graffiti management and pressure cleaning services,3668,193,178,15,0
+INV414350,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,112393.61,2027-01-18,Open spaces management - region 1,3676,144,144,0,0
+INV414351,"['InvoiceAmount', 'ContractNumber']",['InvoiceDate'],Programmed Facility Management Pty Ltd,,2027-01-20,Building maintenance services,3630,220,205,15,0
+INV414352,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,113776.58,2029-01-23,Integrated security services,3686,159,144,15,0
+INV414353,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,200000.0,2025-11-03,Parking technology services,3623,148,148,0,0
+INV414354,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,2755.15,2025-07-08,Street cleaning,3669,178,178,0,0
+INV414355,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,14181.29,2026-12-09,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414356,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,221489.16,2029-01-27,Open spaces management - region 2,3677,159,154,5,0
+INV414357,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,88387.43,2026-04-20,Integrated security services,3686,144,144,0,0
+INV414358,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,33022.53,2026-08-16,Management of Active Melbourne recreation facilities,3615,148,148,0,0
+INV414359,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2026-08-15,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414360,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,57210.48,2027-05-22,Vehicle tow away and impound services,3585,159,144,15,0
+INV414361,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,1604.42,2029-03-17,Civil infrastructure services,3665,129,114,15,0
+INV414362,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,185342.52,2025-03-03,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414363,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,190377.42,2025-07-04,Building cleaning services,3634,144,144,0,0
+INV414364,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,160413.46,2029-04-20,Street cleaning,3669,159,144,15,0
+INV414365,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,101303.43,2028-01-29,Street cleaning,3669,144,144,0,0
+INV414366,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,0.0,2026-08-27,Street cleaning,3669,185,178,0,7
+INV414367,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,194921.58,2027-11-11,Integrated security services, ,188,178,10,0
+INV414368,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,145041.67,2027-02-10,Civil infrastructure services,3665,144,144,0,0
+INV414369,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,162337.07,2029-01-15,Open spaces management - region 2,3677,149,144,5,0
+INV414370,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,47540.88,2028-02-12,Vehicle tow away and impound services,3585,159,144,15,0
+INV414371,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,196774.85,2026-03-31,Management of Active Melbourne recreation facilities,3615,154,154,0,0
+INV414372,['ContractNumber'],['InvoiceAmount'],Nationwide Towing Services,200000.0,2027-11-10,Vehicle tow away and impound services,3585,139,124,15,0
+INV414373,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Showtime Event Group Pty Ltd,129531.96,2025-08-21,Melbourne Town Hall venue management,3670,188,188,0,0
+INV414374,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2025-06-27,Waste management services,3556,178,178,0,0
+INV414375,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,68592.3,2025-12-24,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414376,['ContractNumber'],"['Provider', 'InvoiceAmount']",National Protective Services Pty Ltd,186852.63,2025-12-26,Integrated security services,3686,148,148,0,0
+INV414377,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,151177.3,2029-12-01,Integrated security services,3686,159,144,15,0
+INV414378,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,183499.14,2026-04-29,Parking technology services,3623,159,144,15,0
+INV414379,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,12582.57,2028-04-23,Building maintenance services,3630,163,148,15,0
+INV414380,['ContractNumber'],['InvoiceAmount'],Showtime Event Group Pty Ltd,150639.51,2028-01-24,Melbourne Town Hall venue management,3670,124,124,0,0
+INV414381,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,84037.94,2028-01-31,Management of Active Melbourne recreation facilities, ,154,144,10,0
+INV414382,['ContractNumber'],['InvoiceDate'],Spotless Facility Services Pty Ltd,112526.9,2029-11-13,Street cleaning,3669,135,120,15,0
+INV414383,['ContractNumber'],['InvoiceDate'],Spotless Facility Services Pty Ltd,59400.49,2028-04-02,Street cleaning,3669,120,120,0,0
+INV414384,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,174834.13,2028-05-03,Integrated security services,3686,149,144,5,0
+INV414385,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,200000.0,2025-02-22,Open spaces management - region 1,3676,148,148,0,0
+INV414386,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,191213.66,2029-11-28,Graffiti management and pressure cleaning services,3668,193,178,15,0
+INV414387,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,208093.5,2026-06-23,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414388,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,83257.53,2029-04-20,Integrated security services,3686,159,144,15,0
+INV414389,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,240067.68,2026-05-25,Integrated security services,3686,144,144,0,0
+INV414390,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",National Protective Services Pty Ltd,46106.87,2026-09-07,Integrated security services,3686,178,178,0,0
+INV414391,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2029-01-11,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414392,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,143175.22,2028-03-20,Parking technology services,3623,163,148,15,0
+INV414393,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,4836.49,2028-12-01,Parking technology services, ,188,178,10,0
+INV414394,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,55750.58,2028-10-07,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414395,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,23994.8,2029-10-10,Civil infrastructure services,3665,159,144,15,0
+INV414396,"['InvoiceDate', 'ContractNumber']",['InvoiceAmount'],SERCO,223672.36,,Open spaces management - region 2,3677,199,199,0,0
+INV414397,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,186885.6,2028-02-29,Civil infrastructure services,3665,144,144,0,0
+INV414398,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,187981.32,2029-02-17,Open spaces management - region 1,3676,183,178,5,0
+INV414399,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,115735.88,2025-08-13,Integrated security services,3686,144,144,0,0
+INV414400,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,100000.0,2026-09-23,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414401,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2029-09-12,Civil infrastructure services,3665,169,154,15,0
+INV414402,['ContractNumber'],['Provider'],Programmed Facility Management Pty Ltd,171660.82,2028-06-08,Building maintenance services, ,124,114,10,0
+INV414403,['ContractNumber'],[],Citywide Service Solutions Pty Ltd,153419.51,2026-08-25,Open spaces management - region 1,3676,94,94,0,0
+INV414404,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,23483.48,2026-09-23,Street cleaning,3669,178,178,0,0
+INV414405,['ContractNumber'],['InvoiceAmount'],National Protective Services Pty Ltd,0.0,2025-12-10,Integrated security services,3686,131,124,0,7
+INV414406,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Victorian YMCA Community Programming Pty Ltd,9105.71,2027-09-20,Management of Active Melbourne recreation facilities,3615,227,212,15,0
+INV414407,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,77957.5,2029-12-20,Building maintenance services,3630,193,178,15,0
+INV414408,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,200000.0,2026-01-30,Parking technology services,3623,183,178,5,0
+INV414409,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2026-11-03,Civil infrastructure services,3665,185,178,0,7
+INV414410,['ContractNumber'],['Provider'],Showtime Event Group Pty Ltd,150470.73,2025-03-21,Melbourne Town Hall venue management,3670,114,114,0,0
+INV414411,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,173053.18,2029-12-21,Parking technology services,3623,159,144,15,0
+INV414412,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,200000.0,2025-05-12,Waste management services,3556,148,148,0,0
+INV414413,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,96148.39,2027-05-23,Waste management services,3556,193,178,15,0
+INV414414,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,132539.84,2026-09-11,Building cleaning services, ,188,178,10,0
+INV414415,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,162990.7,2025-11-30,Tree management maintenance services,3678,144,144,0,0
+INV414416,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,163395.24,2025-12-30,Building maintenance services,3630,148,148,0,0
+INV414417,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,15873.27,2026-01-09,Open spaces management - region 1,3676,144,144,0,0
+INV414418,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,195882.27,2026-04-16,Open spaces management - region 2,3677,178,178,0,0
+INV414419,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,155011.97,2025-06-10,Building maintenance services,3630,120,120,0,0
+INV414420,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,200000.0,2026-07-14,Vehicle tow away and impound services,3585,178,178,0,0
+INV414421,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,63511.3,2029-11-05,Waste management services,3556,193,178,15,0
+INV414422,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,24087.81,2026-03-16,Building maintenance services,3630,178,178,0,0
+INV414423,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Spotless Facility Services Pty Ltd,228558.64,2025-10-29,Street cleaning,3669,178,178,0,0
+INV414424,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,98045.48,2027-02-15,Open spaces management - region 1,3676,144,144,0,0
+INV414425,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,151467.52,2027-06-24,Street cleaning,3669,114,114,0,0
+INV414426,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,233392.38,2027-11-30,Street cleaning,3669,178,178,0,0
+INV414427,['ContractNumber'],['InvoiceAmount'],National Protective Services Pty Ltd,81345.68,2025-10-18,Integrated security services,3686,124,124,0,0
+INV414428,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,178758.85,2026-07-13,Parking technology services,3623,159,144,15,0
+INV414429,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,203539.61,2027-10-26,Civil infrastructure services,3665,114,114,0,0
+INV414430,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,200000.0,2027-12-23,Vehicle tow away and impound services,3585,193,178,15,0
+INV414431,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,143906.78,2027-02-23,Tree management maintenance services,3678,114,114,0,0
+INV414432,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,241607.59,2026-10-20,Building maintenance services,3630,135,120,15,0
+INV414433,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,100000.0,2029-10-01,Integrated security services,3686,193,178,15,0
+INV414434,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,218789.84,2027-05-05,Open spaces management - region 2,3677,154,154,0,0
+INV414435,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,175306.93,2029-01-02,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414436,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,213728.9,2027-10-22,Building cleaning services,3634,169,154,15,0
+INV414437,['ContractNumber'],"['Provider', 'InvoiceAmount']",Showtime Event Group Pty Ltd,200000.0,2026-11-21,Melbourne Town Hall venue management,3670,148,148,0,0
+INV414438,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2026-05-29,Open spaces management - region 2,3677,154,154,0,0
+INV414439,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,183076.06,2026-10-30,Management of Active Melbourne recreation facilities,3615,148,148,0,0
+INV414440,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,6558.19,2029-08-11,Management of Active Melbourne recreation facilities, ,154,144,10,0
+INV414441,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,225101.06,2029-09-09,Tree management maintenance services,3678,129,114,15,0
+INV414442,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,2207.69,2027-12-09,Waste management services,3556,193,178,15,0
+INV414443,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,229620.67,2029-07-07,Melbourne Town Hall venue management,3670,193,178,15,0
+INV414444,['ContractNumber'],"['InvoiceAmount', 'ContractTitle']",Nationwide Towing Services,101687.33,2028-02-07,Vehicle tow away and impound services,3585,173,158,15,0
+INV414445,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,142302.79,,Civil infrastructure services,3665,223,223,0,0
+INV414446,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,57019.52,2028-11-09,Building cleaning services,3634,169,154,15,0
+INV414447,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,194274.36,2025-10-06,Integrated security services,3686,178,178,0,0
+INV414448,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,168466.88,2027-02-27,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414449,['ContractNumber'],['InvoiceAmount'],Menzies International (Aust) Pty Ltd,206546.77,2026-02-08,Building cleaning services,3634,124,124,0,0
+INV414450,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,204600.99,2027-04-27,Parking technology services,3623,193,178,15,0
+INV414451,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,234266.8,2027-03-09,Open spaces management - region 1,3676,114,114,0,0
+INV414452,['ContractNumber'],"['Provider', 'InvoiceAmount']",Calcorp Services Pty Ltd,88090.93,2026-05-19,Graffiti management and pressure cleaning services,3668,148,148,0,0
+INV414453,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-12-14,Civil infrastructure services,3665,178,178,0,0
+INV414454,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,125938.57,2029-01-14,Civil infrastructure services,3665,193,178,15,0
+INV414455,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,139297.36,2029-02-20,Tree management maintenance services,3678,159,154,5,0
+INV414456,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,114378.58,2025-05-24,Open spaces management - region 1,3676,178,178,0,0
+INV414457,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,201578.35,2027-12-23,Integrated security services,3686,144,144,0,0
+INV414458,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2026-09-06,Building cleaning services,3634,193,178,15,0
+INV414459,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,37370.64,2026-05-25,Management of Active Melbourne recreation facilities,3615,154,154,0,0
+INV414460,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,66970.09,2026-12-08,Waste management services,3556,159,144,15,0
+INV414461,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Reino International Pty Ltd T/A Duncan Solutions,89189.78,2029-02-11,Parking technology services,3623,193,178,15,0
+INV414462,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,100186.14,2029-07-30,Waste management services,3556,159,144,15,0
+INV414463,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,61160.76,2027-04-03,Management of Active Melbourne recreation facilities,3615,149,144,5,0
+INV414464,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,200000.0,2025-09-30,Waste management services,3556,178,178,0,0
+INV414465,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,177739.91,2025-11-04,Open spaces management - region 1,3676,144,144,0,0
+INV414466,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,35226.78,2025-02-06,Building cleaning services,3634,144,144,0,0
+INV414467,['ContractNumber'],['InvoiceAmount'],Menzies International (Aust) Pty Ltd,19859.16,2025-06-26,Building cleaning services,3634,124,124,0,0
+INV414468,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,206085.3,2029-02-14,Waste management services, ,164,154,10,0
+INV414469,['ContractNumber'],['InvoiceDate'],Showtime Event Group Pty Ltd,132693.41,2025-07-26,Melbourne Town Hall venue management,3670,120,120,0,0
+INV414470,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,101886.93,2028-07-01,Building maintenance services,3630,193,178,15,0
+INV414471,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2025-01-23,Street cleaning,3669,154,154,0,0
+INV414472,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,104806.12,2028-10-30,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414473,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,126770.49,2029-06-24,Building cleaning services,3634,193,178,15,0
+INV414474,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,41845.83,2027-03-12,Parking technology services,3623,193,178,15,0
+INV414475,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,0.0,2028-12-12,Waste management services,3556,200,178,15,7
+INV414476,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",National Protective Services Pty Ltd,125014.34,,Integrated security services,3686,223,223,0,0
+INV414477,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,5597.94,2029-10-22,Open spaces management - region 1,3676,163,148,15,0
+INV414478,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,128244.14,2028-11-05,Waste management services,3556,159,144,15,0
+INV414479,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,132329.47,2028-04-04,Building maintenance services,3630,193,178,15,0
+INV414480,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,176042.12,2026-12-09,Street cleaning,3669,178,178,0,0
+INV414481,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2025-03-22,Civil infrastructure services,3665,178,178,0,0
+INV414482,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,155805.53,2026-08-17,Tree management maintenance services,3678,120,120,0,0
+INV414483,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Cleanaway Waste Management Limited,238021.22,2025-10-13,Waste management services,3556,212,212,0,0
+INV414484,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,230908.73,2026-04-28,Civil infrastructure services,3665,144,144,0,0
+INV414485,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",National Protective Services Pty Ltd,100000.0,,Integrated security services,3686,223,223,0,0
+INV414486,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,36814.43,2028-02-15,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414487,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,208504.39,2029-05-26,Building maintenance services,3630,159,144,15,0
+INV414488,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,187958.81,2025-12-14,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414489,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,218522.53,2027-09-19,Integrated security services,3686,178,178,0,0
+INV414490,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,210173.09,2026-06-20,Civil infrastructure services,3665,178,178,0,0
+INV414491,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,76350.62,2029-08-03,Integrated security services,3686,159,144,15,0
+INV414492,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,215720.58,2029-05-17,Open spaces management - region 1,3676,193,178,15,0
+INV414493,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,202057.09,2029-07-02,Building maintenance services,3630,193,178,15,0
+INV414494,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,123131.72,2027-11-09,Civil infrastructure services,3665,178,178,0,0
+INV414495,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,64882.32,2029-10-23,Tree management maintenance services,3678,193,178,15,0
+INV414496,['ContractNumber'],['InvoiceDate'],SERCO,121876.09,2029-11-16,Open spaces management - region 2,3677,135,120,15,0
+INV414497,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,34266.89,2025-07-05,Building cleaning services,3634,144,144,0,0
+INV414498,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2027-12-23,Civil infrastructure services,3665,178,178,0,0
+INV414499,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,168725.44,2026-05-01,Open spaces management - region 1,3676,178,178,0,0
+INV414500,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,179159.98,2026-11-27,Building cleaning services,3634,159,144,15,0
+INV414501,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-02-01,Open spaces management - region 1,3676,178,178,0,0
+INV414502,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,199193.56,2025-07-20,Tree management maintenance services,3678,120,120,0,0
+INV414503,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100696.61,2025-05-07,Open spaces management - region 1,3676,154,154,0,0
+INV414504,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2030-01-01,Vehicle tow away and impound services,3585,193,178,15,0
+INV414505,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,172485.52,2028-01-20,Civil infrastructure services,3665,144,144,0,0
+INV414506,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,217046.69,2028-09-04,Building cleaning services,3634,169,154,15,0
+INV414507,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,92213.7,2027-06-14,Parking technology services,3623,193,178,15,0
+INV414508,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,164327.41,2029-12-23,Civil infrastructure services,3665,159,144,15,0
+INV414509,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,226647.97,2025-04-22,Street cleaning,3669,144,144,0,0
+INV414510,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,198168.88,2025-01-16,Management of Active Melbourne recreation facilities, ,158,148,10,0
+INV414511,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,168190.04,2028-02-03,Building cleaning services,3634,159,144,15,0
+INV414512,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,157812.19,2027-08-15,Integrated security services,3686,144,144,0,0
+INV414513,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,126383.5,2028-07-09,Building maintenance services,3630,169,154,15,0
+INV414514,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,51757.23,2025-09-23,Open spaces management - region 1,3676,120,120,0,0
+INV414515,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,128658.48,2029-03-27,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414516,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,226754.15,2025-04-19,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414517,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,99468.03,2029-01-15,Street cleaning, ,188,178,10,0
+INV414518,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,31756.7,2026-07-23,Integrated security services,3686,178,178,0,0
+INV414519,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2028-10-10,Open spaces management - region 2,3677,178,178,0,0
+INV414520,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,149952.87,2027-01-10,Melbourne Town Hall venue management, ,154,144,10,0
+INV414521,['ContractNumber'],[],Nationwide Towing Services,241310.7,2025-09-02,Vehicle tow away and impound services,3585,94,94,0,0
+INV414522,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,92779.15,2028-01-23,Open spaces management - region 2,3677,154,154,0,0
+INV414523,['ContractNumber'],['InvoiceAmount'],Victorian YMCA Community Programming Pty Ltd,179442.82,2029-05-29,Management of Active Melbourne recreation facilities,3615,139,124,15,0
+INV414524,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,60843.64,2027-11-30,Open spaces management - region 1,3676,154,154,0,0
+INV414525,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,118658.06,2027-12-24,Vehicle tow away and impound services,3585,193,178,15,0
+INV414526,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,,2028-05-21,Melbourne Town Hall venue management,3670,229,229,0,0
+INV414527,['ContractNumber'],['Provider'],SERCO,202785.55,2028-10-04,Open spaces management - region 2,3677,114,114,0,0
+INV414528,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,76677.68,2027-05-30,Parking technology services,3623,159,144,15,0
+INV414529,['ContractNumber'],"['Provider', 'InvoiceAmount']",SERCO,200000.0,2028-10-19,Open spaces management - region 2,3677,148,148,0,0
+INV414530,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,125171.71,2026-07-15,Street cleaning,3669,144,144,0,0
+INV414531,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,27262.62,2027-06-29,Waste management services, ,188,178,10,0
+INV414532,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,131024.17,2029-10-31,Waste management services,3556,169,154,15,0
+INV414533,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2028-11-29,Street cleaning,3669,178,178,0,0
+INV414534,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,61578.09,2028-12-22,Street cleaning,3669,154,154,0,0
+INV414535,['ContractNumber'],['InvoiceDate'],SERCO,215139.81,2025-11-09,Open spaces management - region 2,3677,120,120,0,0
+INV414536,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,200000.0,2028-08-17,Vehicle tow away and impound services,3585,193,178,15,0
+INV414537,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,88633.86,2027-12-16,Tree management maintenance services,3678,148,148,0,0
+INV414538,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,175941.77,2025-03-05,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414539,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,113535.99,2027-12-29,Street cleaning,3669,178,178,0,0
+INV414540,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,69344.59,2029-08-09,Graffiti management and pressure cleaning services,3668,159,144,15,0
+INV414541,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,176536.31,2025-07-05,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414542,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,233637.25,2025-01-01,Waste management services,3556,178,178,0,0
+INV414543,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,0.0,,Open spaces management - region 1, ,240,223,10,7
+INV414544,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,81720.81,2027-03-17,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414545,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,83648.71,2025-08-19,Open spaces management - region 1,3676,148,148,0,0
+INV414546,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,217377.15,2027-12-08,Vehicle tow away and impound services,3585,193,178,15,0
+INV414547,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,183686.23,2025-03-05,Street cleaning,3669,178,178,0,0
+INV414548,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,0.0,2027-09-14,Open spaces management - region 2,3677,161,154,0,7
+INV414549,['ContractNumber'],['Provider'],National Protective Services Pty Ltd,132330.19,2026-02-17,Integrated security services,3686,114,114,0,0
+INV414550,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,100000.0,2029-09-12,Graffiti management and pressure cleaning services,3668,193,178,15,0
+INV414551,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2029-03-19,Building cleaning services,3634,193,178,15,0
+INV414552,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Cleanaway Waste Management Limited,167423.95,2026-10-28,Waste management services,3556,227,212,15,0
+INV414553,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,200000.0,2027-01-30,Vehicle tow away and impound services,3585,193,178,15,0
+INV414554,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,0.0,2029-06-16,Parking technology services,3623,176,154,15,7
+INV414555,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,150904.3,2027-07-23,Parking technology services,3623,169,154,15,0
+INV414556,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,191904.89,2025-05-24,Management of Active Melbourne recreation facilities, ,188,178,10,0
+INV414557,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,100034.09,2025-02-16,Parking technology services, ,158,148,10,0
+INV414558,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,83372.0,2027-05-02,Civil infrastructure services,3665,148,148,0,0
+INV414559,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,247694.34,2025-06-05,Open spaces management - region 2,3677,154,154,0,0
+INV414560,['ContractNumber'],['InvoiceDate'],Reino International Pty Ltd T/A Duncan Solutions,91674.16,2027-07-05,Parking technology services,3623,135,120,15,0
+INV414561,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,41427.35,2029-01-22,Building cleaning services,3634,159,144,15,0
+INV414562,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,145682.89,2028-08-18,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414563,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,200000.0,2028-01-30,Building maintenance services,3630,169,154,15,0
+INV414564,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,247040.98,2029-08-31,Tree management maintenance services, ,154,144,10,0
+INV414565,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,117087.09,2029-11-30,Integrated security services,3686,193,178,15,0
+INV414566,['ContractNumber'],"['Provider', 'InvoiceAmount']",Showtime Event Group Pty Ltd,157250.63,2027-11-15,Melbourne Town Hall venue management,3670,148,148,0,0
+INV414567,['ContractNumber'],"['Provider', 'InvoiceAmount', 'ContractTitle']",Calcorp Services Pty Ltd,25405.84,2025-06-14,Graffiti management and pressure cleaning services,3668,182,182,0,0
+INV414568,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,107489.25,2025-01-15,Parking technology services,3623,154,154,0,0
+INV414569,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,7154.13,2026-01-12,Tree management maintenance services,3678,178,178,0,0
+INV414570,['ContractNumber'],['Provider'],Showtime Event Group Pty Ltd,8930.15,2029-11-13,Melbourne Town Hall venue management,3670,129,114,15,0
+INV414571,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,100000.0,2029-03-09,Building cleaning services,3634,193,178,15,0
+INV414572,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,229191.4,2027-08-14,Integrated security services,3686,178,178,0,0
+INV414573,['ContractNumber'],[],Programmed Facility Management Pty Ltd,100230.01,2028-01-01,Building maintenance services, ,104,94,10,0
+INV414574,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,45351.64,2026-02-06,Open spaces management - region 2,3677,178,178,0,0
+INV414575,['ContractNumber'],['Provider'],Programmed Facility Management Pty Ltd,225631.99,2026-09-02,Building maintenance services,3630,119,114,5,0
+INV414576,['ContractNumber'],['InvoiceAmount'],Victorian YMCA Community Programming Pty Ltd,100000.0,2026-09-03,Management of Active Melbourne recreation facilities, ,134,124,10,0
+INV414577,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,103695.81,2025-01-24,Tree management maintenance services,3678,178,178,0,0
+INV414578,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,184139.32,2026-06-08,Building maintenance services,3630,154,154,0,0
+INV414579,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,21261.76,2028-01-14,Building cleaning services,3634,135,120,15,0
+INV414580,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,64925.01,2025-02-19,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414581,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,170111.04,2027-11-20,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414582,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,216872.01,2028-05-15,Open spaces management - region 1,3676,144,144,0,0
+INV414583,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,115429.03,2026-07-07,Civil infrastructure services,3665,178,178,0,0
+INV414584,['ContractNumber'],['Provider'],Menzies International (Aust) Pty Ltd,42907.79,2029-05-13,Building cleaning services,3634,129,114,15,0
+INV414585,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,36965.43,2025-05-02,Tree management maintenance services,3678,178,178,0,0
+INV414586,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,37093.16,2027-07-30,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414587,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,171448.24,2028-07-18,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414588,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,185611.79,2025-12-15,Vehicle tow away and impound services,3585,154,154,0,0
+INV414589,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,,2026-10-11,Waste management services,3556,244,229,15,0
+INV414590,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,79133.2,2028-01-18,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414591,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,200000.0,2027-03-29,Waste management services,3556,193,178,15,0
+INV414592,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,100000.0,2026-07-26,Building cleaning services,3634,193,178,15,0
+INV414593,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,118205.0,2025-12-29,Waste management services,3556,154,154,0,0
+INV414594,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,13199.41,2028-08-01,Building cleaning services,3634,159,144,15,0
+INV414595,['ContractNumber'],"['Provider', 'InvoiceAmount']",Programmed Facility Management Pty Ltd,100000.0,2027-02-09,Building maintenance services,3630,163,148,15,0
+INV414596,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,249360.42,2028-11-14,Tree management maintenance services, ,188,178,10,0
+INV414597,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,21758.59,2029-06-28,Civil infrastructure services,3665,163,148,15,0
+INV414598,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,217560.78,2029-02-26,Vehicle tow away and impound services,3585,159,144,15,0
+INV414599,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,100000.0,2028-04-15,Management of Active Melbourne recreation facilities,3615,169,154,15,0
+INV414600,['ContractNumber'],['InvoiceAmount'],Calcorp Services Pty Ltd,100000.0,2027-08-18,Graffiti management and pressure cleaning services,3668,124,124,0,0
+INV414601,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,177167.88,2027-06-11,Building maintenance services, ,188,178,10,0
+INV414602,['ContractNumber'],['Provider'],SERCO,109932.08,2028-03-25,Open spaces management - region 2,3677,114,114,0,0
+INV414603,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2025-09-02,Building maintenance services,3630,178,178,0,0
+INV414604,['ContractNumber'],"['Provider', 'InvoiceAmount']",Calcorp Services Pty Ltd,200000.0,2028-06-11,Graffiti management and pressure cleaning services,3668,148,148,0,0
+INV414605,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,40087.68,2028-03-04,Building maintenance services,3630,193,178,15,0
+INV414606,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,24304.91,2027-05-25,Waste management services,3556,159,144,15,0
+INV414607,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,102928.72,2028-08-11,Integrated security services,3686,193,178,15,0
+INV414608,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,12742.57,2029-11-25,Vehicle tow away and impound services,3585,193,178,15,0
+INV414609,['ContractNumber'],[],Victorian YMCA Community Programming Pty Ltd,224942.49,2029-01-02,Management of Active Melbourne recreation facilities, ,104,94,10,0
+INV414610,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,206885.48,2026-05-09,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414611,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2027-05-04,Open spaces management - region 2,3677,178,178,0,0
+INV414612,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,206322.02,2029-08-08,Management of Active Melbourne recreation facilities, ,158,148,10,0
+INV414613,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,215861.19,2027-07-31,Building cleaning services,3634,159,144,15,0
+INV414614,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2029-09-10,Civil infrastructure services,3665,193,178,15,0
+INV414615,['ContractNumber'],['InvoiceDate'],Cleanaway Waste Management Limited,178795.48,2028-09-22,Waste management services,3556,135,120,15,0
+INV414616,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,162954.59,2026-07-01,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414617,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2029-08-11,Waste management services,3556,169,154,15,0
+INV414618,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,175023.79,2025-01-02,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414619,['ContractNumber'],['Provider'],Cleanaway Waste Management Limited,206913.04,2025-02-20,Waste management services,3556,114,114,0,0
+INV414620,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,104344.83,2028-10-08,Street cleaning,3669,144,144,0,0
+INV414621,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,105788.03,2026-08-11,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414622,['ContractNumber'],[],Reino International Pty Ltd T/A Duncan Solutions,8066.47,2028-03-07,Parking technology services,3623,109,94,15,0
+INV414623,['ContractNumber'],['InvoiceDate'],Calcorp Services Pty Ltd,237427.77,2027-05-30,Graffiti management and pressure cleaning services,3668,120,120,0,0
+INV414624,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100797.86,2026-05-27,Street cleaning,3669,178,178,0,0
+INV414625,"['InvoiceDate', 'ContractNumber']",['Provider'],SERCO,141946.35,,Open spaces management - region 2,3677,189,189,0,0
+INV414626,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,217897.45,2025-01-19,Open spaces management - region 1,3676,120,120,0,0
+INV414627,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,202845.27,2027-09-23,Open spaces management - region 1,3676,178,178,0,0
+INV414628,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,119488.09,2028-12-22,Integrated security services,3686,159,144,15,0
+INV414629,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,235665.76,2029-04-19,Building cleaning services,3634,159,144,15,0
+INV414630,['ContractNumber'],['InvoiceDate'],SERCO,178522.6,2027-05-13,Open spaces management - region 2,3677,120,120,0,0
+INV414631,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2027-01-30,Street cleaning,3669,178,178,0,0
+INV414632,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,21495.78,2029-02-02,Waste management services, ,188,178,10,0
+INV414633,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,0.0,2028-02-22,Waste management services,3556,200,178,15,7
+INV414634,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2028-09-25,Open spaces management - region 1,3676,185,178,0,7
+INV414635,['ContractNumber'],['Provider'],Showtime Event Group Pty Ltd,25507.92,2028-05-08,Melbourne Town Hall venue management,3670,114,114,0,0
+INV414636,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,84821.54,2027-07-10,Street cleaning,3669,178,178,0,0
+INV414637,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,143667.33,2028-06-06,Integrated security services,3686,193,178,15,0
+INV414638,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,135331.34,2026-02-18,Integrated security services,3686,144,144,0,0
+INV414639,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,203143.47,2028-06-27,Integrated security services,3686,193,178,15,0
+INV414640,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,0.0,2026-07-12,Melbourne Town Hall venue management, ,195,178,10,7
+INV414641,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,67567.08,2028-02-20,Building maintenance services,3630,193,178,15,0
+INV414642,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,187494.54,2029-03-25,Vehicle tow away and impound services,3585,193,178,15,0
+INV414643,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,155905.09,2025-09-30,Civil infrastructure services,3665,120,120,0,0
+INV414644,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,23801.07,2028-01-08,Street cleaning, ,154,144,10,0
+INV414645,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,200000.0,2026-07-21,Melbourne Town Hall venue management, ,188,178,10,0
+INV414646,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2028-09-04,Tree management maintenance services,3678,185,178,0,7
+INV414647,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,77961.16,2028-09-10,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414648,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2029-01-25,Tree management maintenance services,3678,183,178,5,0
+INV414649,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,53783.84,2027-09-13,Integrated security services,3686,154,154,0,0
+INV414650,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,34642.6,2029-12-27,Melbourne Town Hall venue management,3670,193,178,15,0
+INV414651,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,231620.41,2029-07-22,Civil infrastructure services,3665,159,144,15,0
+INV414652,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,122389.93,2027-12-19,Civil infrastructure services,3665,154,154,0,0
+INV414653,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,114850.99,2026-02-08,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414654,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,200000.0,2026-02-06,Open spaces management - region 2,3677,178,178,0,0
+INV414655,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,39765.7,2029-06-02,Street cleaning,3669,159,144,15,0
+INV414656,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,183703.05,2027-08-07,Tree management maintenance services,3678,120,120,0,0
+INV414657,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,221329.23,2027-01-29,Street cleaning,3669,144,144,0,0
+INV414658,['ContractNumber'],['InvoiceAmount'],National Protective Services Pty Ltd,0.0,2025-06-05,Integrated security services,3686,131,124,0,7
+INV414659,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,170626.88,2027-08-18,Building cleaning services,3634,193,178,15,0
+INV414660,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,188980.72,2029-06-22,Tree management maintenance services,3678,139,124,15,0
+INV414661,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,162470.12,2027-07-25,Building cleaning services,3634,169,154,15,0
+INV414662,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2025-08-19,Street cleaning,3669,178,178,0,0
+INV414663,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,188018.77,2025-02-09,Graffiti management and pressure cleaning services,3668,144,144,0,0
+INV414664,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,174101.57,2026-07-17,Street cleaning,3669,178,178,0,0
+INV414665,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2028-09-06,Waste management services,3556,193,178,15,0
+INV414666,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,36369.77,2029-03-19,Building cleaning services,3634,193,178,15,0
+INV414667,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,73915.13,2027-04-06,Building cleaning services,3634,193,178,15,0
+INV414668,['ContractNumber'],[],Programmed Facility Management Pty Ltd,65093.4,2025-09-12,Building maintenance services,3630,94,94,0,0
+INV414669,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,13838.88,2029-05-05,Street cleaning,3669,159,144,15,0
+INV414670,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,114574.01,2027-03-05,Integrated security services,3686,144,144,0,0
+INV414671,['ContractNumber'],"['InvoiceDate', 'ContractTitle']",Spotless Facility Services Pty Ltd,47221.06,2029-06-01,Street cleaning,3669,169,154,15,0
+INV414672,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,121842.23,2028-06-23,Waste management services,3556,163,148,15,0
+INV414673,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,200000.0,2027-01-09,Parking technology services,3623,193,178,15,0
+INV414674,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,57856.86,2029-03-27,Civil infrastructure services,3665,193,178,15,0
+INV414675,['ContractNumber'],"['Provider', 'InvoiceAmount']",Menzies International (Aust) Pty Ltd,100000.0,2028-03-25,Building cleaning services,3634,163,148,15,0
+INV414676,['ContractNumber'],['Provider'],National Protective Services Pty Ltd,21827.45,2025-11-28,Integrated security services,3686,114,114,0,0
+INV414677,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,211436.95,2026-04-19,Building cleaning services,3634,159,154,5,0
+INV414678,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2027-09-30,Building maintenance services,3630,193,178,15,0
+INV414679,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,56404.31,2029-07-24,Street cleaning,3669,159,144,15,0
+INV414680,['ContractNumber'],"['Provider', 'InvoiceAmount']",Showtime Event Group Pty Ltd,238731.99,2027-07-26,Melbourne Town Hall venue management,3670,148,148,0,0
+INV414681,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,5792.71,2028-01-30,Building cleaning services,3634,135,120,15,0
+INV414682,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,177480.1,2029-04-23,Building maintenance services,3630,159,144,15,0
+INV414683,['ContractNumber'],[],Spotless Facility Services Pty Ltd,180330.39,2028-08-04,Street cleaning,3669,94,94,0,0
+INV414684,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,225445.18,2027-03-07,Graffiti management and pressure cleaning services, ,154,144,10,0
+INV414685,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,107723.16,2027-01-18,Open spaces management - region 1,3676,120,120,0,0
+INV414686,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,222718.65,2025-02-06,Vehicle tow away and impound services,3585,178,178,0,0
+INV414687,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,79569.22,2025-11-07,Civil infrastructure services,3665,124,124,0,0
+INV414688,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,222369.11,2029-06-18,Open spaces management - region 2,3677,169,154,15,0
+INV414689,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,37884.43,2029-02-02,Building cleaning services,3634,159,144,15,0
+INV414690,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,200000.0,2027-11-21,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414691,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,157818.6,2029-10-01,Integrated security services, ,188,178,10,0
+INV414692,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,206312.54,2025-09-29,Integrated security services,3686,154,154,0,0
+INV414693,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,8229.34,2029-04-24,Waste management services,3556,193,178,15,0
+INV414694,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,240257.61,2026-02-07,Waste management services,3556,149,144,5,0
+INV414695,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,170571.19,2026-01-11,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414696,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,202712.75,2027-05-18,Management of Active Melbourne recreation facilities,3615,153,148,5,0
+INV414697,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,168676.43,2026-02-10,Building cleaning services,3634,120,120,0,0
+INV414698,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,111446.67,2027-12-19,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414699,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,14202.58,2028-11-27,Open spaces management - region 1,3676,212,212,0,0
+INV414700,['ContractNumber'],['InvoiceAmount'],Spotless Facility Services Pty Ltd,200000.0,2027-07-11,Street cleaning,3669,124,124,0,0
+INV414701,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,179262.8,2027-09-06,Street cleaning, ,154,144,10,0
+INV414702,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,206687.06,2026-04-30,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414703,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,150595.15,2027-08-24,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414704,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,134618.85,2026-02-11,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414705,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,154810.65,2027-10-07,Building maintenance services,3630,169,154,15,0
+INV414706,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,61303.58,2025-02-16,Open spaces management - region 1,3676,120,120,0,0
+INV414707,['ContractNumber'],"['Provider', 'InvoiceAmount']",Showtime Event Group Pty Ltd,200000.0,2028-10-31,Melbourne Town Hall venue management, ,158,148,10,0
+INV414708,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,202227.05,2025-11-13,Tree management maintenance services,3678,144,144,0,0
+INV414709,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,46467.24,2028-02-07,Open spaces management - region 1, ,124,114,10,0
+INV414710,['ContractNumber'],"['Provider', 'InvoiceAmount', 'ContractTitle']",Showtime Event Group Pty Ltd,69500.65,2028-07-06,Melbourne Town Hall venue management,3670,182,182,0,0
+INV414711,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,217731.0,2026-09-21,Open spaces management - region 1,3676,178,178,0,0
+INV414712,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,80299.82,2025-12-07,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414713,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,90901.75,2027-01-07,Open spaces management - region 2,3677,154,154,0,0
+INV414714,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,83798.55,2026-08-21,Open spaces management - region 2,3677,144,144,0,0
+INV414715,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,200000.0,2028-07-02,Building maintenance services,3630,193,178,15,0
+INV414716,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,21880.51,2025-11-25,Integrated security services,3686,178,178,0,0
+INV414717,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,,2026-01-08,Waste management services,3556,234,229,5,0
+INV414718,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,57466.64,2028-02-19,Integrated security services,3686,183,178,5,0
+INV414719,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,47679.02,2029-10-20,Building maintenance services,3630,193,178,15,0
+INV414720,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,20579.89,2025-04-21,Waste management services,3556,178,178,0,0
+INV414721,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,0.0,2025-12-28,Building cleaning services, ,195,178,10,7
+INV414722,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Showtime Event Group Pty Ltd,0.0,2029-07-01,Melbourne Town Hall venue management,3670,210,188,15,7
+INV414723,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,0.0,2026-12-06,Open spaces management - region 2,3677,161,154,0,7
+INV414724,['ContractNumber'],['InvoiceAmount'],SERCO,200210.77,2025-07-15,Open spaces management - region 2,3677,124,124,0,0
+INV414725,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,208123.18,2028-06-02,Building cleaning services,3634,159,144,15,0
+INV414726,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,84043.39,2029-12-14,Melbourne Town Hall venue management,3670,193,178,15,0
+INV414727,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,166646.41,2028-02-18,Integrated security services,3686,183,178,5,0
+INV414728,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,100000.0,2026-10-09,Management of Active Melbourne recreation facilities,3615,154,154,0,0
+INV414729,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2025-12-01,Civil infrastructure services,3665,178,178,0,0
+INV414730,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,117450.1,2029-12-05,Building cleaning services,3634,193,178,15,0
+INV414731,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,108016.63,2026-01-09,Parking technology services,3623,149,144,5,0
+INV414732,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,106720.82,2028-03-12,Open spaces management - region 1,3676,144,144,0,0
+INV414733,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,100000.0,2028-09-15,Parking technology services,3623,169,154,15,0
+INV414734,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,246401.52,2029-03-14,Tree management maintenance services,3678,149,144,5,0
+INV414735,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,35234.14,2025-09-01,Vehicle tow away and impound services,3585,178,178,0,0
+INV414736,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,71066.0,2029-03-01,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414737,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-02-27,Civil infrastructure services,3665,178,178,0,0
+INV414738,['ContractNumber'],[],SERCO,41920.88,2029-10-16,Open spaces management - region 2,3677,109,94,15,0
+INV414739,['ContractNumber'],['InvoiceDate'],Calcorp Services Pty Ltd,88254.57,2026-01-08,Graffiti management and pressure cleaning services,3668,120,120,0,0
+INV414740,['ContractNumber'],['InvoiceDate'],National Protective Services Pty Ltd,47304.17,2026-03-27,Integrated security services,3686,120,120,0,0
+INV414741,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,223040.29,2027-05-07,Management of Active Melbourne recreation facilities,3615,159,154,5,0
+INV414742,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2027-01-23,Waste management services,3556,193,178,15,0
+INV414743,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,62613.55,2029-10-20,Waste management services,3556,193,178,15,0
+INV414744,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,35132.27,2029-06-03,Tree management maintenance services,3678,159,144,15,0
+INV414745,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,100000.0,2026-04-05,Integrated security services,3686,178,178,0,0
+INV414746,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,90520.6,2026-04-05,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414747,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,131341.05,2028-03-10,Civil infrastructure services,3665,144,144,0,0
+INV414748,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,14660.93,2027-05-19,Open spaces management - region 2,3677,144,144,0,0
+INV414749,['ContractNumber'],['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,61220.27,2028-01-29,Management of Active Melbourne recreation facilities,3615,135,120,15,0
+INV414750,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2027-08-18,Vehicle tow away and impound services,3585,193,178,15,0
+INV414751,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,17973.23,2025-03-27,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414752,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,100000.0,2025-01-07,Civil infrastructure services,3665,148,148,0,0
+INV414753,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,199723.82,2027-12-22,Building cleaning services,3634,193,178,15,0
+INV414754,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,14181.47,2025-08-06,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414755,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,166226.67,2028-12-17,Waste management services,3556,159,144,15,0
+INV414756,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,100000.0,2026-06-17,Building cleaning services,3634,183,178,5,0
+INV414757,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,100000.0,2027-01-22,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414758,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,197855.04,2028-01-09,Civil infrastructure services,3665,144,144,0,0
+INV414759,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,76651.89,2027-07-15,Tree management maintenance services,3678,144,144,0,0
+INV414760,['ContractNumber'],['Provider'],Programmed Facility Management Pty Ltd,130653.72,2028-12-24,Building maintenance services,3630,129,114,15,0
+INV414761,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,185299.95,2028-02-22,Building maintenance services,3630,135,120,15,0
+INV414762,['ContractNumber'],['InvoiceDate'],Calcorp Services Pty Ltd,9936.75,2028-02-03,Graffiti management and pressure cleaning services,3668,120,120,0,0
+INV414763,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,55334.23,2028-09-10,Street cleaning,3669,178,178,0,0
+INV414764,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-10-19,Tree management maintenance services,3678,178,178,0,0
+INV414765,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2025-08-30,Street cleaning,3669,178,178,0,0
+INV414766,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,100000.0,2027-10-23,Integrated security services,3686,178,178,0,0
+INV414767,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2029-08-14,Building cleaning services,3634,193,178,15,0
+INV414768,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,86402.82,2027-05-25,Parking technology services,3623,169,154,15,0
+INV414769,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,100000.0,2025-04-18,Open spaces management - region 1,3676,148,148,0,0
+INV414770,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,0.0,2028-01-29,Parking technology services,3623,176,154,15,7
+INV414771,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,193411.85,2025-05-04,Integrated security services,3686,178,178,0,0
+INV414772,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,134723.71,2028-07-14,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414773,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-09-19,Tree management maintenance services,3678,178,178,0,0
+INV414774,['ContractNumber'],['InvoiceAmount'],Nationwide Towing Services,51963.59,2027-09-24,Vehicle tow away and impound services,3585,139,124,15,0
+INV414775,['ContractNumber'],"['Provider', 'InvoiceAmount', 'ContractTitle']",Reino International Pty Ltd T/A Duncan Solutions,200000.0,2027-06-26,Parking technology services,3623,197,182,15,0
+INV414776,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,210068.99,2028-12-01,Street cleaning,3669,178,178,0,0
+INV414777,"['InvoiceAmount', 'ContractNumber']",['InvoiceDate'],Calcorp Services Pty Ltd,,2028-02-03,Graffiti management and pressure cleaning services,3668,205,205,0,0
+INV414778,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,148543.06,2029-10-29,Open spaces management - region 2,3677,193,178,15,0
+INV414779,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Spotless Facility Services Pty Ltd,223501.12,2029-03-30,Street cleaning,3669,183,178,5,0
+INV414780,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,111568.11,2026-02-27,Waste management services,3556,149,144,5,0
+INV414781,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Nationwide Towing Services,187379.83,2026-01-21,Vehicle tow away and impound services,3585,178,178,0,0
+INV414782,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,154890.04,2025-05-16,Building cleaning services,3634,144,144,0,0
+INV414783,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,38226.38,2028-12-01,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414784,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2026-06-12,Street cleaning,3669,178,178,0,0
+INV414785,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,128831.65,2027-08-18,Civil infrastructure services,3665,144,144,0,0
+INV414786,['ContractNumber'],[],SERCO,186217.32,2027-08-22,Open spaces management - region 2,3677,94,94,0,0
+INV414787,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,18689.99,2027-09-26,Open spaces management - region 2, ,164,154,10,0
+INV414788,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,156981.49,2025-05-16,Street cleaning,3669,144,144,0,0
+INV414789,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,200000.0,2029-06-02,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414790,"['InvoiceDate', 'ContractNumber']",['Provider'],Citywide Service Solutions Pty Ltd,109904.55,,Open spaces management - region 1,3676,189,189,0,0
+INV414791,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,76231.99,2029-07-02,Open spaces management - region 1,3676,159,144,15,0
+INV414792,['ContractNumber'],"['Provider', 'InvoiceAmount']",Nationwide Towing Services,200000.0,2029-02-08,Vehicle tow away and impound services,3585,163,148,15,0
+INV414793,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,32568.7,2026-11-24,Building cleaning services, ,188,178,10,0
+INV414794,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,83490.47,2029-03-13,Integrated security services,3686,169,154,15,0
+INV414795,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,22282.07,,Open spaces management - region 1,3676,223,223,0,0
+INV414796,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,71250.13,2026-08-03,Civil infrastructure services,3665,144,144,0,0
+INV414797,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Calcorp Services Pty Ltd,70350.84,2029-08-15,Graffiti management and pressure cleaning services,3668,193,178,15,0
+INV414798,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,103520.8,2027-06-15,Parking technology services,3623,159,144,15,0
+INV414799,['ContractNumber'],[],Reino International Pty Ltd T/A Duncan Solutions,126090.94,2026-10-26,Parking technology services,3623,109,94,15,0
+INV414800,['ContractNumber'],['Provider'],Showtime Event Group Pty Ltd,27634.1,2026-04-27,Melbourne Town Hall venue management,3670,114,114,0,0
+INV414801,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,220043.21,2025-07-14,Waste management services,3556,178,178,0,0
+INV414802,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,0.0,2029-08-10,Melbourne Town Hall venue management,3670,200,178,15,7
+INV414803,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2027-01-09,Building cleaning services,3634,193,178,15,0
+INV414804,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,132075.31,2026-05-11,Tree management maintenance services,3678,154,154,0,0
+INV414805,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,237994.79,2028-06-08,Tree management maintenance services,3678,154,154,0,0
+INV414806,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,28386.65,2026-01-04,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414807,"['ContractTitle', 'ContractNumber']",['Provider'],Cleanaway Waste Management Limited,117367.6,2026-05-20,Building maintenance services, ,209,199,10,0
+INV414808,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,9225.41,2029-07-20,Open spaces management - region 1,3676,129,114,15,0
+INV414809,['ContractNumber'],['InvoiceAmount'],Reino International Pty Ltd T/A Duncan Solutions,117152.35,2026-03-07,Parking technology services,3623,129,124,5,0
+INV414810,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,206106.14,2029-03-12,Street cleaning,3669,149,144,5,0
+INV414811,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2029-11-01,Open spaces management - region 1,3676,200,178,15,7
+INV414812,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,29402.99,2028-06-19,Building cleaning services,3634,159,144,15,0
+INV414813,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,146621.87,2029-03-31,Building maintenance services,3630,193,178,15,0
+INV414814,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2028-04-15,Street cleaning,3669,154,154,0,0
+INV414815,['ContractNumber'],"['Provider', 'InvoiceAmount']",Menzies International (Aust) Pty Ltd,87024.54,2027-09-25,Building cleaning services,3634,163,148,15,0
+INV414816,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,15394.94,2027-02-24,Civil infrastructure services,3665,114,114,0,0
+INV414817,['ContractNumber'],"['Provider', 'InvoiceDate']",SERCO,233120.97,2029-05-20,Open spaces management - region 2,3677,159,144,15,0
+INV414818,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,100000.0,2029-07-02,Waste management services,3556,193,178,15,0
+INV414819,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,128963.37,2025-07-21,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414820,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,100077.67,2026-02-14,Civil infrastructure services,3665,178,178,0,0
+INV414821,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,55128.02,2025-02-07,Waste management services,3556,178,178,0,0
+INV414822,['ContractNumber'],"['Provider', 'InvoiceDate']",National Protective Services Pty Ltd,249380.63,2025-09-09,Integrated security services,3686,144,144,0,0
+INV414823,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,219948.95,2025-11-11,Parking technology services,3623,144,144,0,0
+INV414824,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Calcorp Services Pty Ltd,20984.59,2028-01-25,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414825,['ContractNumber'],[],Showtime Event Group Pty Ltd,204240.3,2025-09-13,Melbourne Town Hall venue management,3670,94,94,0,0
+INV414826,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,138720.88,2029-12-02,Building cleaning services,3634,193,178,15,0
+INV414827,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,196738.53,2027-10-08,Building cleaning services,3634,193,178,15,0
+INV414828,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,100000.0,2027-09-28,Tree management maintenance services,3678,212,212,0,0
+INV414829,"['InvoiceAmount', 'ContractNumber']",['InvoiceDate'],Spotless Facility Services Pty Ltd,,2029-12-27,Street cleaning,3669,220,205,15,0
+INV414830,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,62797.33,2027-03-10,Open spaces management - region 2,3677,178,178,0,0
+INV414831,['ContractNumber'],[],Programmed Facility Management Pty Ltd,238728.25,2027-10-17,Building maintenance services,3630,109,94,15,0
+INV414832,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,410.87,2028-10-06,Vehicle tow away and impound services,3585,159,144,15,0
+INV414833,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,95921.96,2027-06-06,Building maintenance services,3630,193,178,15,0
+INV414834,['ContractNumber'],[],Reino International Pty Ltd T/A Duncan Solutions,202324.95,2027-09-25,Parking technology services,3623,109,94,15,0
+INV414835,['ContractNumber'],['InvoiceDate'],Nationwide Towing Services,43467.73,2029-09-07,Vehicle tow away and impound services,3585,135,120,15,0
+INV414836,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,21163.04,2025-08-01,Building maintenance services,3630,144,144,0,0
+INV414837,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,148908.88,2029-09-27,Civil infrastructure services,3665,159,144,15,0
+INV414838,['ContractNumber'],['InvoiceAmount'],Showtime Event Group Pty Ltd,200000.0,2026-12-16,Melbourne Town Hall venue management,3670,124,124,0,0
+INV414839,"['InvoiceDate', 'ContractNumber']","['Provider', 'InvoiceAmount', 'ContractTitle']",Citywide Service Solutions Pty Ltd,100000.0,,Tree management maintenance services,3678,257,257,0,0
+INV414840,"['InvoiceAmount', 'ContractNumber']",['InvoiceDate'],SERCO,,2027-01-16,Open spaces management - region 2,3677,205,205,0,0
+INV414841,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2027-04-08,Tree management maintenance services,3678,178,178,0,0
+INV414842,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,87278.56,2028-07-06,Building maintenance services,3630,159,144,15,0
+INV414843,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,19899.32,2029-12-15,Building cleaning services,3634,193,178,15,0
+INV414844,"['InvoiceDate', 'ContractNumber']",[],SERCO,121353.16,,Open spaces management - region 2,3677,169,169,0,0
+INV414845,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,249921.58,2028-07-20,Parking technology services,3623,169,154,15,0
+INV414846,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2026-07-21,Tree management maintenance services,3678,178,178,0,0
+INV414847,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Victorian YMCA Community Programming Pty Ltd,100000.0,2029-12-19,Management of Active Melbourne recreation facilities,3615,227,212,15,0
+INV414848,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,8554.04,2025-10-06,Building cleaning services,3634,144,144,0,0
+INV414849,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,154421.35,2027-01-16,Vehicle tow away and impound services,3585,169,154,15,0
+INV414850,"['InvoiceAmount', 'ContractNumber']",['Provider'],Programmed Facility Management Pty Ltd,,2028-11-08,Building maintenance services,3630,214,199,15,0
+INV414851,['ContractNumber'],['Provider'],Citywide Service Solutions Pty Ltd,26263.2,2029-07-19,Tree management maintenance services,3678,129,114,15,0
+INV414852,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,6143.26,2026-10-25,Building cleaning services,3634,193,178,15,0
+INV414853,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,31167.45,2029-02-10,Building cleaning services,3634,193,178,15,0
+INV414854,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-09-25,Tree management maintenance services,3678,178,178,0,0
+INV414855,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,22027.31,2029-10-07,Civil infrastructure services,3665,159,144,15,0
+INV414856,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,200000.0,2028-02-16,Open spaces management - region 1,3676,178,178,0,0
+INV414857,['ContractNumber'],[],Menzies International (Aust) Pty Ltd,197086.03,2025-12-03,Building cleaning services,3634,94,94,0,0
+INV414858,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,199614.21,2026-05-11,Waste management services,3556,193,178,15,0
+INV414859,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,5750.2,2026-02-17,Open spaces management - region 1,3676,148,148,0,0
+INV414860,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,54246.0,2027-02-03,Melbourne Town Hall venue management,3670,154,154,0,0
+INV414861,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,109668.12,2026-08-23,Street cleaning,3669,154,154,0,0
+INV414862,['ContractNumber'],['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,24274.67,2026-10-28,Management of Active Melbourne recreation facilities,3615,120,120,0,0
+INV414863,['ContractNumber'],"['Provider', 'InvoiceAmount']",Citywide Service Solutions Pty Ltd,100000.0,2025-11-10,Civil infrastructure services, ,158,148,10,0
+INV414864,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,69284.63,2025-08-24,Parking technology services,3623,178,178,0,0
+INV414865,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,241114.23,2028-09-14,Integrated security services,3686,169,154,15,0
+INV414866,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,74332.91,2029-11-10,Vehicle tow away and impound services,3585,159,144,15,0
+INV414867,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,145948.13,2028-01-04,Street cleaning, ,188,178,10,0
+INV414868,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,98344.85,2025-10-26,Parking technology services, ,188,178,10,0
+INV414869,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,229848.41,2026-04-23,Civil infrastructure services,3665,120,120,0,0
+INV414870,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,73621.43,2027-10-18,Civil infrastructure services,3665,178,178,0,0
+INV414871,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2028-06-25,Building maintenance services,3630,169,154,15,0
+INV414872,['ContractNumber'],"['Provider', 'InvoiceAmount']",Menzies International (Aust) Pty Ltd,30062.09,2026-03-21,Building cleaning services,3634,148,148,0,0
+INV414873,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,24929.13,2028-08-27,Vehicle tow away and impound services, ,154,144,10,0
+INV414874,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,82822.93,2029-02-24,Tree management maintenance services,3678,183,178,5,0
+INV414875,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,236117.68,2028-04-22,Waste management services,3556,159,144,15,0
+INV414876,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2029-04-08,Civil infrastructure services,3665,193,178,15,0
+INV414877,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,182960.99,2026-05-01,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414878,['ContractNumber'],['Provider'],Calcorp Services Pty Ltd,126205.06,2025-01-03,Graffiti management and pressure cleaning services,3668,114,114,0,0
+INV414879,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,181680.2,2028-04-08,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414880,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,236624.6,2025-01-24,Building maintenance services,3630,120,120,0,0
+INV414881,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Citywide Service Solutions Pty Ltd,114078.14,2026-08-20,Tree management maintenance services,3678,178,178,0,0
+INV414882,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,100000.0,2029-05-02,Graffiti management and pressure cleaning services,3668,193,178,15,0
+INV414883,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,0.0,2027-08-11,Tree management maintenance services,3678,185,178,0,7
+INV414884,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,148754.42,2026-11-08,Parking technology services,3623,193,178,15,0
+INV414885,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Reino International Pty Ltd T/A Duncan Solutions,36030.75,2029-06-29,Parking technology services,3623,193,178,15,0
+INV414886,['ContractNumber'],"['Provider', 'InvoiceDate']",Programmed Facility Management Pty Ltd,59683.23,2027-06-11,Building maintenance services,3630,159,144,15,0
+INV414887,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,0.0,2027-12-25,Vehicle tow away and impound services,3585,200,178,15,7
+INV414888,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,53197.16,2025-07-26,Parking technology services,3623,178,178,0,0
+INV414889,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2027-05-27,Building maintenance services,3630,193,178,15,0
+INV414890,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2029-07-10,Vehicle tow away and impound services,3585,193,178,15,0
+INV414891,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,107758.18,2025-06-26,Street cleaning,3669,178,178,0,0
+INV414892,['ContractNumber'],"['Provider', 'InvoiceAmount']",Reino International Pty Ltd T/A Duncan Solutions,0.0,2029-08-07,Parking technology services,3623,170,148,15,7
+INV414893,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,179939.26,2029-04-06,Parking technology services,3623,193,178,15,0
+INV414894,"['InvoiceAmount', 'ContractNumber']","['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,,2029-07-15,Open spaces management - region 1,3676,244,229,15,0
+INV414895,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,138737.02,2025-06-26,Graffiti management and pressure cleaning services,3668,178,178,0,0
+INV414896,['ContractNumber'],['Provider'],Cleanaway Waste Management Limited,188629.0,2029-09-08,Waste management services,3556,129,114,15,0
+INV414897,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,232066.63,2028-10-06,Parking technology services,3623,159,144,15,0
+INV414898,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,93022.3,2028-05-30,Street cleaning,3669,144,144,0,0
+INV414899,['ContractNumber'],['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,192793.37,2029-04-11,Management of Active Melbourne recreation facilities,3615,135,120,15,0
+INV414900,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,25903.33,2027-07-19,Parking technology services,3623,159,144,15,0
+INV414901,['ContractNumber'],"['Provider', 'InvoiceAmount', 'ContractTitle']",National Protective Services Pty Ltd,216932.48,2027-03-10,Integrated security services,3686,182,182,0,0
+INV414902,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,20896.61,2029-09-01,Open spaces management - region 1,3676,159,144,15,0
+INV414903,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,200000.0,2026-01-16,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414904,['ContractNumber'],"['Provider', 'InvoiceAmount']",Victorian YMCA Community Programming Pty Ltd,59874.89,2026-12-07,Management of Active Melbourne recreation facilities,3615,148,148,0,0
+INV414905,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,141616.82,2028-05-30,Integrated security services,3686,193,178,15,0
+INV414906,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,100000.0,2029-06-09,Building maintenance services,3630,193,178,15,0
+INV414907,['ContractNumber'],"['Provider', 'InvoiceAmount']",Nationwide Towing Services,74108.62,2026-02-25,Vehicle tow away and impound services,3585,148,148,0,0
+INV414908,['ContractNumber'],"['Provider', 'InvoiceDate', 'ContractTitle']",Menzies International (Aust) Pty Ltd,196129.06,2026-03-22,Building cleaning services,3634,178,178,0,0
+INV414909,['ContractNumber'],['InvoiceAmount'],Citywide Service Solutions Pty Ltd,200000.0,2028-09-20,Civil infrastructure services,3665,139,124,15,0
+INV414910,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,18576.55,2029-01-20,Waste management services,3556,159,144,15,0
+INV414911,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,188361.61,2026-10-08,Open spaces management - region 1,3676,120,120,0,0
+INV414912,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-06-25,Open spaces management - region 1,3676,178,178,0,0
+INV414913,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,91159.68,2025-01-07,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414914,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-09-24,Tree management maintenance services,3678,154,154,0,0
+INV414915,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,98806.47,2027-02-17,Open spaces management - region 1,3676,178,178,0,0
+INV414916,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,100000.0,2025-12-20,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414917,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,18880.83,2025-06-26,Street cleaning,3669,178,178,0,0
+INV414918,['ContractNumber'],"['Provider', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,143311.72,2027-06-10,Building cleaning services,3634,159,144,15,0
+INV414919,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,109178.28,2028-08-04,Building maintenance services,3630,193,178,15,0
+INV414920,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,93952.27,2029-06-29,Civil infrastructure services,3665,193,178,15,0
+INV414921,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,209077.38,2027-08-03,Building maintenance services,3630,193,178,15,0
+INV414922,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,225877.6,2027-01-08,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414923,['ContractNumber'],[],Cleanaway Waste Management Limited,210011.09,2027-09-27,Waste management services,3556,109,94,15,0
+INV414924,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,0.0,2026-07-02,Melbourne Town Hall venue management,3670,185,178,0,7
+INV414925,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,207090.25,2026-12-05,Parking technology services,3623,193,178,15,0
+INV414926,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,79386.45,2026-08-22,Building cleaning services,3634,193,178,15,0
+INV414927,['ContractNumber'],"['Provider', 'InvoiceAmount']",National Protective Services Pty Ltd,60125.39,2027-06-19,Integrated security services,3686,148,148,0,0
+INV414928,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,142147.2,2028-01-21,Integrated security services,3686,178,178,0,0
+INV414929,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,66956.56,2027-04-15,Graffiti management and pressure cleaning services,3668,154,154,0,0
+INV414930,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,240230.57,2026-05-30,Parking technology services,3623,159,144,15,0
+INV414931,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,241652.06,2028-02-16,Open spaces management - region 1,3676,120,120,0,0
+INV414932,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,27641.61,2026-10-02,Vehicle tow away and impound services,3585,183,178,5,0
+INV414933,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,156041.92,2029-01-08,Civil infrastructure services,3665,193,178,15,0
+INV414934,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,99919.47,2027-07-23,Tree management maintenance services,3678,178,178,0,0
+INV414935,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,202913.08,2026-05-08,Management of Active Melbourne recreation facilities,3615,144,144,0,0
+INV414936,['ContractNumber'],"['Provider', 'InvoiceDate']",Cleanaway Waste Management Limited,57790.02,2026-11-25,Waste management services,3556,159,144,15,0
+INV414937,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,53076.06,2028-07-13,Open spaces management - region 1,3676,178,178,0,0
+INV414938,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,100000.0,2029-02-11,Street cleaning,3669,183,178,5,0
+INV414939,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,158245.88,2026-09-23,Civil infrastructure services,3665,144,144,0,0
+INV414940,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,240328.91,2028-07-25,Civil infrastructure services,3665,159,144,15,0
+INV414941,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Programmed Facility Management Pty Ltd,150967.23,2028-07-20,Building maintenance services,3630,193,178,15,0
+INV414942,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,138246.52,2027-05-11,Building cleaning services,3634,169,154,15,0
+INV414943,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,44426.06,2025-07-03,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414944,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,15476.74,2029-11-25,Waste management services,3556,193,178,15,0
+INV414945,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2025-02-23,Civil infrastructure services,3665,178,178,0,0
+INV414946,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Cleanaway Waste Management Limited,200000.0,2029-05-30,Waste management services,3556,227,212,15,0
+INV414947,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,67369.93,2025-06-11,Building cleaning services,3634,178,178,0,0
+INV414948,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,25842.16,2028-10-21,Vehicle tow away and impound services,3585,193,178,15,0
+INV414949,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,106378.93,2029-12-20,Management of Active Melbourne recreation facilities,3615,169,154,15,0
+INV414950,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Calcorp Services Pty Ltd,158265.97,2027-03-16,Graffiti management and pressure cleaning services, ,188,178,10,0
+INV414951,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,229629.14,2026-06-20,Vehicle tow away and impound services,3585,178,178,0,0
+INV414952,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,20054.27,2027-08-25,Waste management services,3556,193,178,15,0
+INV414953,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,167553.74,2028-03-29,Building cleaning services,3634,193,178,15,0
+INV414954,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,154622.73,2026-03-16,Integrated security services,3686,178,178,0,0
+INV414955,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,28670.45,2029-02-19,Street cleaning,3669,183,178,5,0
+INV414956,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2029-09-12,Open spaces management - region 2,3677,169,154,15,0
+INV414957,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2028-06-23,Tree management maintenance services,3678,178,178,0,0
+INV414958,['ContractNumber'],['InvoiceDate'],Victorian YMCA Community Programming Pty Ltd,223228.26,2027-02-02,Management of Active Melbourne recreation facilities,3615,120,120,0,0
+INV414959,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,149804.19,2025-12-03,Integrated security services,3686,178,178,0,0
+INV414960,['ContractNumber'],"['Provider', 'InvoiceAmount']",Menzies International (Aust) Pty Ltd,224886.37,2028-04-01,Building cleaning services,3634,163,148,15,0
+INV414961,['ContractNumber'],['InvoiceDate'],Reino International Pty Ltd T/A Duncan Solutions,190333.41,2029-08-19,Parking technology services,3623,135,120,15,0
+INV414962,['ContractNumber'],['Provider'],Nationwide Towing Services,61100.32,2027-01-02,Vehicle tow away and impound services,3585,129,114,15,0
+INV414963,['ContractNumber'],['Provider'],Spotless Facility Services Pty Ltd,55336.88,2026-07-17,Street cleaning,3669,114,114,0,0
+INV414964,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,200000.0,2025-06-06,Building cleaning services,3634,154,154,0,0
+INV414965,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,147002.37,2027-02-14,Vehicle tow away and impound services,3585,193,178,15,0
+INV414966,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate', 'ContractTitle']",Spotless Facility Services Pty Ltd,184543.74,2029-08-24,Street cleaning,3669,227,212,15,0
+INV414967,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,200000.0,2029-03-09,Street cleaning,3669,183,178,5,0
+INV414968,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,90957.34,2028-08-29,Open spaces management - region 1,3676,178,178,0,0
+INV414969,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,0.0,2028-12-31,Street cleaning,3669,166,154,5,7
+INV414970,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,96567.49,2026-09-18,Street cleaning,3669,178,178,0,0
+INV414971,['ContractNumber'],"['Provider', 'InvoiceAmount']",Cleanaway Waste Management Limited,186163.18,2028-06-30,Waste management services,3556,163,148,15,0
+INV414972,['ContractNumber'],['InvoiceDate'],Citywide Service Solutions Pty Ltd,246580.62,2025-01-02,Tree management maintenance services,3678,120,120,0,0
+INV414973,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Menzies International (Aust) Pty Ltd,0.0,2029-06-24,Building cleaning services,3634,200,178,15,7
+INV414974,['ContractNumber'],"['Provider', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,36569.73,2028-07-02,Management of Active Melbourne recreation facilities,3615,159,144,15,0
+INV414975,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",SERCO,100000.0,2026-01-31,Open spaces management - region 2,3677,178,178,0,0
+INV414976,['ContractNumber'],"['Provider', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,155769.81,2027-02-21,Tree management maintenance services,3678,144,144,0,0
+INV414977,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,148712.33,2025-07-12,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414978,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,200000.0,2029-01-01,Management of Active Melbourne recreation facilities,3615,193,178,15,0
+INV414979,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,139152.73,2028-04-05,Waste management services,3556,193,178,15,0
+INV414980,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Spotless Facility Services Pty Ltd,153015.22,2028-12-29,Street cleaning,3669,178,178,0,0
+INV414981,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Victorian YMCA Community Programming Pty Ltd,241929.34,2027-02-23,Management of Active Melbourne recreation facilities,3615,178,178,0,0
+INV414982,['ContractNumber'],"['Provider', 'InvoiceDate']",Nationwide Towing Services,42451.61,2026-11-28,Vehicle tow away and impound services,3585,159,144,15,0
+INV414983,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,200573.24,2027-07-23,Vehicle tow away and impound services,3585,169,154,15,0
+INV414984,['ContractNumber'],['InvoiceDate'],Calcorp Services Pty Ltd,184742.37,2028-01-14,Graffiti management and pressure cleaning services,3668,120,120,0,0
+INV414985,['ContractNumber'],"['Provider', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,241772.0,2028-11-03,Parking technology services,3623,159,144,15,0
+INV414986,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Showtime Event Group Pty Ltd,100000.0,2028-07-05,Melbourne Town Hall venue management,3670,178,178,0,0
+INV414987,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Reino International Pty Ltd T/A Duncan Solutions,138042.11,2029-12-28,Parking technology services,3623,193,178,15,0
+INV414988,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Citywide Service Solutions Pty Ltd,100000.0,2026-02-10,Tree management maintenance services,3678,178,178,0,0
+INV414989,['ContractNumber'],['InvoiceDate'],Programmed Facility Management Pty Ltd,180069.23,2029-10-24,Building maintenance services,3630,135,120,15,0
+INV414990,['ContractNumber'],['InvoiceAmount'],Showtime Event Group Pty Ltd,185836.28,2026-01-22,Melbourne Town Hall venue management,3670,124,124,0,0
+INV414991,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",SERCO,234032.77,2027-09-20,Open spaces management - region 2,3677,154,154,0,0
+INV414992,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",Cleanaway Waste Management Limited,2528.56,2025-04-07,Waste management services,3556,154,154,0,0
+INV414993,['ContractNumber'],['InvoiceDate'],Menzies International (Aust) Pty Ltd,84744.02,2028-10-23,Building cleaning services,3634,135,120,15,0
+INV414994,['ContractNumber'],"['Provider', 'InvoiceAmount', 'InvoiceDate']",Nationwide Towing Services,100000.0,2025-02-18,Vehicle tow away and impound services,3585,178,178,0,0
+INV414995,['ContractNumber'],"['Provider', 'InvoiceDate']",Showtime Event Group Pty Ltd,34423.29,2028-01-26,Melbourne Town Hall venue management,3670,144,144,0,0
+INV414996,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,200000.0,2027-10-06,Integrated security services,3686,154,154,0,0
+INV414997,['ContractNumber'],"['Provider', 'InvoiceDate']",Spotless Facility Services Pty Ltd,47461.28,2025-06-17,Street cleaning,3669,144,144,0,0
+INV414998,['ContractNumber'],"['InvoiceAmount', 'InvoiceDate']",National Protective Services Pty Ltd,50875.65,2027-11-19,Integrated security services,3686,154,154,0,0
+INV414999,['ContractNumber'],"['Provider', 'ContractTitle']",Victorian YMCA Community Programming Pty Ltd,140337.97,2027-03-06,Management of Active Melbourne recreation facilities,3615,148,148,0,0
+INV415000,['ContractNumber'],"['Provider', 'InvoiceDate']",Calcorp Services Pty Ltd,8611.63,2027-07-01,Graffiti management and pressure cleaning services,3668,144,144,0,0
