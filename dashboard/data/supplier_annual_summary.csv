@@ -1,6 +1,6 @@
 Provider_Clean,ContractTitle_Clean,ContractNumber_Clean,Year,AnnualSpend,RiskScore,DataQualityRisk,ContractRisk,FinancialRisk,ComplianceFlag
 Calcorp Services Pty Ltd,Building cleaning services, ,2025.0,85369.25,239.0,229.0,10.0,0.0,ContractMismatch
-Calcorp Services Pty Ltd,Building cleaning services, ,2027.0,35739.82,239.0,229.0,10.0,0.0,ContractMismatch
+Calcorp Services Pty Ltd,Building cleaning services, ,2027.0,237979.14,214.0,204.0,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Building cleaning services, ,2028.0,114507.0,273.0,263.0,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Building maintenance services, ,2025.0,338585.02,255.25,245.25,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Building maintenance services, ,2026.0,87467.27,273.0,263.0,10.0,0.0,ContractMismatch
@@ -10,16 +10,16 @@ Calcorp Services Pty Ltd,Civil infrastructure services, ,2026.0,80657.86,243.0,2
 Calcorp Services Pty Ltd,Civil infrastructure services, ,2027.0,175583.22,249.0,239.0,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Civil infrastructure services, ,2028.0,169436.5,215.0,205.0,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Civil infrastructure services, ,2029.0,150891.86,239.0,229.0,10.0,0.0,ContractMismatch
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2025.0,30686376.4,165.82745098039214,155.44313725490196,10.0,0.3843137254901961,ContractMismatch
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2026.0,34088251.47,164.10211267605635,153.80633802816902,10.0,0.29577464788732394,ContractMismatch
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2027.0,34377844.19,161.90035587188612,151.70106761565836,10.0,0.199288256227758,ContractMismatch
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2025.0,30699476.9,165.9140625,155.53125,10.0,0.3828125,ContractMismatch
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2026.0,34174089.67,164.1859649122807,153.89122807017543,10.0,0.29473684210526313,ContractMismatch
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2027.0,34547854.04,161.7872340425532,151.5886524822695,10.0,0.19858156028368795,ContractMismatch
 Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2028.0,33891816.66,164.5222222222222,154.1851851851852,10.0,0.337037037037037,ContractMismatch
 Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services, ,2029.0,35395068.81,163.8972602739726,153.58561643835617,10.0,0.3116438356164384,ContractMismatch
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2025.0,670719978.03,157.5704303052593,157.29624862081647,0.0,0.2741816844428099,OverUpper
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2026.0,669003808.79,157.00256786500367,156.69442406456346,0.0,0.30814380044020545,OverUpper
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2027.0,682170026.79,156.64179913294797,156.38005780346822,0.0,0.2617413294797688,OverUpper
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2028.0,681397467.09,156.65126276195593,156.34533404979402,0.0,0.30592871216192014,OverUpper
-Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2029.0,668217196.99,169.1276908923643,156.3411223551058,12.516099356025759,0.2704691812327507,OverUpper
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2025.0,672110895.92,157.5663976522377,157.29035216434335,0.0,0.2760454878943507,OverUpper
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2026.0,671259255.77,157.0086001829826,156.70118938700824,0.0,0.3074107959743824,OverUpper
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2027.0,685531517.65,156.66187050359713,156.4,0.0,0.26187050359712233,OverUpper
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2028.0,682245568.64,156.64550169915935,156.34001073153283,0.0,0.30549096762654265,OverUpper
+Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2029.0,669960514.96,169.09965131216737,156.31345200954303,12.515140392732611,0.27105890989172327,OverUpper
 Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3668,2030.0,2333105.03,173.38095238095238,157.71428571428572,15.0,0.6666666666666666,UnderLower
 Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3669,2025.0,1285116.8399999999,206.30769230769232,196.30769230769232,10.0,0.0,ContractMismatch
 Calcorp Services Pty Ltd,Graffiti management and pressure cleaning services,3669,2026.0,1401753.23,212.3846153846154,201.84615384615384,10.0,0.5384615384615384,ContractMismatch
@@ -72,13 +72,13 @@ Citywide Service Solutions Pty Ltd,Building maintenance services, ,2029.0,97252.
 Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2025.0,34244878.3,166.3079847908745,155.9619771863118,10.0,0.34600760456273766,ContractMismatch
 Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2026.0,31277198.19,165.96296296296296,155.54814814814816,10.0,0.4148148148148148,ContractMismatch
 Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2027.0,33062435.66,164.1480144404332,153.76895306859205,10.0,0.37906137184115524,ContractMismatch
-Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2028.0,32167578.52,165.11923076923077,154.9576923076923,10.0,0.16153846153846155,ContractMismatch
+Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2028.0,32338867.05,165.11494252873564,154.95402298850576,10.0,0.16091954022988506,ContractMismatch
 Citywide Service Solutions Pty Ltd,Civil infrastructure services, ,2029.0,32059484.68,164.72761194029852,154.59701492537314,10.0,0.13059701492537312,ContractMismatch
-Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2025.0,661216360.42,156.54192949907235,156.24063079777366,0.0,0.3012987012987013,OverUpper
-Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2026.0,672647692.75,156.53503301540718,156.29365370506235,0.0,0.2413793103448276,OverUpper
-Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2027.0,682343196.98,156.27387717690192,156.0031164069661,0.0,0.2707607699358387,OverUpper
-Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2028.0,654457581.54,165.40427126264518,156.285687523417,8.83664293742975,0.2819408017984264,OverUpper
-Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2029.0,656227957.84,171.82529895366218,156.5519431988042,15.0,0.273355754857997,OverUpper
+Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2025.0,663398383.78,156.51775804661486,156.21735109137995,0.0,0.30040695523492417,OverUpper
+Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2026.0,674106240.74,156.54192603441962,156.29970706700843,0.0,0.2422189674112047,OverUpper
+Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2027.0,683830936.83,156.27959743824337,156.00933211344923,0.0,0.27026532479414456,OverUpper
+Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2028.0,656646538.94,165.43054518297237,156.30153099327856,8.848020911127707,0.2809932785660941,OverUpper
+Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2029.0,657382338.63,171.8238255033557,156.55108128262492,15.0,0.2727442207307979,OverUpper
 Citywide Service Solutions Pty Ltd,Civil infrastructure services,3665,2030.0,1706206.21,165.6153846153846,150.6153846153846,15.0,0.0,UnderLower
 Citywide Service Solutions Pty Ltd,Civil infrastructure services,3676,2025.0,3172554.19,165.83333333333334,155.54166666666666,10.0,0.2916666666666667,ContractMismatch
 Citywide Service Solutions Pty Ltd,Civil infrastructure services,3676,2026.0,1920831.78,165.8235294117647,155.41176470588235,10.0,0.4117647058823529,ContractMismatch
@@ -111,24 +111,24 @@ Citywide Service Solutions Pty Ltd,Melbourne Town Hall venue management, ,2027.0
 Citywide Service Solutions Pty Ltd,Melbourne Town Hall venue management, ,2028.0,424842.22,246.0,234.6,10.0,1.4,ContractMismatch
 Citywide Service Solutions Pty Ltd,Melbourne Town Hall venue management, ,2029.0,325229.74,253.66666666666666,243.66666666666666,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2025.0,32122878.12,166.59550561797752,156.1760299625468,10.0,0.41947565543071164,ContractMismatch
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2026.0,36010238.78,166.65172413793104,156.4344827586207,10.0,0.21724137931034482,ContractMismatch
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2027.0,31951884.669999998,162.29249011857706,152.098814229249,10.0,0.19367588932806323,ContractMismatch
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2028.0,36810857.25,163.78787878787878,153.55218855218854,10.0,0.2356902356902357,ContractMismatch
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2026.0,36249156.09,166.60824742268042,156.39175257731958,10.0,0.21649484536082475,ContractMismatch
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2027.0,32141636.57,162.25984251968504,152.06692913385828,10.0,0.19291338582677164,ContractMismatch
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2028.0,37007253.72,163.83612040133778,153.6020066889632,10.0,0.23411371237458195,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2029.0,36893777.98,163.9703947368421,153.78618421052633,10.0,0.18421052631578946,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1, ,2030.0,0.0,195.0,178.0,10.0,7.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2025.0,2707780.28,161.68421052631578,151.68421052631578,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2026.0,1151709.65,171.31578947368422,160.94736842105263,10.0,0.3684210526315789,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2027.0,2162568.74,160.13333333333333,150.13333333333333,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2028.0,2668024.69,164.9,154.9,10.0,0.0,ContractMismatch
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2029.0,3543042.39,162.07692307692307,151.80769230769232,10.0,0.2692307692307692,ContractMismatch
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2029.0,3743042.39,162.14814814814815,151.88888888888889,10.0,0.25925925925925924,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3665,2030.0,200000.0,188.0,178.0,10.0,0.0,ContractMismatch
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2025.0,671484106.05,156.32776162790697,156.06577034883722,0.0,0.26199127906976744,OverUpper
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2026.0,669109947.38,156.5269111476008,156.24849480021894,0.0,0.2784163473818646,OverUpper
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2027.0,679966422.2,156.20334412081985,155.93024092053219,0.0,0.2731032002876663,OverUpper
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2028.0,674834703.02,156.39349058328762,156.1375022856098,0.012799414883891021,0.24318888279392942,OverUpper
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2029.0,684726206.05,169.21885041056765,156.36433416636916,12.563370224919671,0.291146019278829,OverUpper
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2025.0,672392326.54,156.33236627379873,156.0696282864914,0.0,0.2627379873073436,OverUpper
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2026.0,670714378.55,156.53421914816164,156.25646159446669,0.0,0.27775755369493993,OverUpper
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2027.0,681713682.93,156.2018661403194,155.92930199174592,0.0,0.27256414857347927,OverUpper
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2028.0,676496589.5,156.38569604086845,156.1302681992337,0.01277139208173691,0.24265644955300128,OverUpper
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2029.0,686707920.27,169.20295531422468,156.35161118034537,12.560975609756097,0.2903685241231974,OverUpper
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3676,2030.0,2506766.1,170.8095238095238,155.8095238095238,15.0,0.0,UnderLower
-Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3678,2025.0,2657410.98,166.65217391304347,156.34782608695653,10.0,0.30434782608695654,ContractMismatch
+Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3678,2025.0,2657410.98,166.83333333333334,156.25,10.0,0.5833333333333334,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3678,2026.0,2700781.37,164.95454545454547,154.63636363636363,10.0,0.3181818181818182,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3678,2027.0,2089271.0,158.5,148.1818181818182,10.0,0.3181818181818182,ContractMismatch
 Citywide Service Solutions Pty Ltd,Open spaces management - region 1,3678,2028.0,2495180.15,159.47368421052633,149.47368421052633,10.0,0.0,ContractMismatch
@@ -147,10 +147,10 @@ Citywide Service Solutions Pty Ltd,Street cleaning, ,2026.0,325456.6,241.0,231.0
 Citywide Service Solutions Pty Ltd,Street cleaning, ,2027.0,523961.54000000004,251.66666666666666,241.66666666666666,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Street cleaning, ,2028.0,512214.33999999997,253.66666666666666,243.66666666666666,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Street cleaning, ,2029.0,515077.19999999995,248.0,238.0,10.0,0.0,ContractMismatch
-Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2025.0,37648390.76,164.45714285714286,154.21269841269842,10.0,0.24444444444444444,ContractMismatch
-Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2026.0,36007077.11,163.6797153024911,153.4555160142349,10.0,0.22419928825622776,ContractMismatch
-Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2027.0,35458083.06,163.7439446366782,153.42906574394465,10.0,0.314878892733564,ContractMismatch
-Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2028.0,36107837.15,164.88737201365188,154.67235494880546,10.0,0.2150170648464164,ContractMismatch
+Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2025.0,37766906.27,164.4367088607595,154.19303797468353,10.0,0.24367088607594936,ContractMismatch
+Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2026.0,36247747.82,163.64664310954063,153.42402826855124,10.0,0.2226148409893993,ContractMismatch
+Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2027.0,35677098.08,163.60824742268042,153.29553264604812,10.0,0.3127147766323024,ContractMismatch
+Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2028.0,36299891.56,164.96598639455783,154.7517006802721,10.0,0.21428571428571427,ContractMismatch
 Citywide Service Solutions Pty Ltd,Tree management maintenance services, ,2029.0,36151895.27,167.73287671232876,157.37328767123287,10.0,0.3595890410958904,ContractMismatch
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3665,2025.0,1625282.99,170.64285714285714,160.64285714285714,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3665,2026.0,3319915.23,160.29166666666666,150.0,10.0,0.2916666666666667,ContractMismatch
@@ -163,11 +163,11 @@ Citywide Service Solutions Pty Ltd,Tree management maintenance services,3676,202
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3676,2027.0,2053291.08,175.10526315789474,164.73684210526315,10.0,0.3684210526315789,ContractMismatch
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3676,2028.0,2188310.91,168.64705882352942,158.64705882352942,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3676,2029.0,2198761.73,168.3684210526316,157.26315789473685,10.0,1.105263157894737,ContractMismatch
-Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2025.0,678470961.01,157.36177224459905,157.08366898571953,0.0,0.2781032588795313,OverUpper
-Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2026.0,679868970.13,156.49278759466281,156.20753696357735,0.0,0.285250631085467,OverUpper
-Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2027.0,676528023.69,156.77507709051332,156.47542173045528,0.0,0.2996553600580446,OverUpper
-Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2028.0,675037132.12,156.43686822275316,156.13747472891012,0.013784230839919132,0.28560926300312445,OverUpper
-Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2029.0,659575763.88,169.74284130796232,156.84241640495105,12.609458710511731,0.29096619249953815,OverUpper
+Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2025.0,680227191.96,157.3623585250091,157.08123402701716,0.0,0.28112449799196787,OverUpper
+Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2026.0,681123926.37,156.4847884788479,156.2,0.0,0.2847884788478848,OverUpper
+Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2027.0,677578119.88,156.76290527078427,156.46241622894402,0.0,0.30048904184024633,OverUpper
+Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2028.0,676598550.84,156.43155579989005,156.13304013194062,0.013743815283122594,0.2847718526663002,OverUpper
+Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2029.0,660283578.27,169.75839173736628,156.85872371818516,12.607893766137957,0.2917742530431575,OverUpper
 Citywide Service Solutions Pty Ltd,Tree management maintenance services,3678,2030.0,2668569.36,164.4,149.4,15.0,0.0,WithinBounds
 Citywide Service Solutions Pty Ltd,Vehicle tow away and impound services, ,2025.0,226107.68,273.0,263.0,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Vehicle tow away and impound services, ,2026.0,198786.44,232.5,219.0,10.0,3.5,ContractMismatch
@@ -177,6 +177,7 @@ Citywide Service Solutions Pty Ltd,Vehicle tow away and impound services, ,2029.
 Citywide Service Solutions Pty Ltd,Waste management services, ,2025.0,119802.72,239.0,229.0,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Waste management services, ,2026.0,421895.49,256.0,244.6,10.0,1.4,ContractMismatch
 Citywide Service Solutions Pty Ltd,Waste management services, ,2027.0,602111.8400000001,244.25,232.5,10.0,1.75,ContractMismatch
+Citywide Service Solutions Pty Ltd,Waste management services, ,2028.0,147193.34,249.0,239.0,10.0,0.0,ContractMismatch
 Citywide Service Solutions Pty Ltd,Waste management services, ,2029.0,286863.36,256.0,246.0,10.0,0.0,ContractMismatch
 Cleanaway Waste Management Limited,Building cleaning services, ,2027.0,531150.01,242.33333333333334,232.33333333333334,10.0,0.0,ContractMismatch
 Cleanaway Waste Management Limited,Building cleaning services, ,2029.0,0.0,280.0,263.0,10.0,7.0,ContractMismatch
@@ -215,29 +216,29 @@ Cleanaway Waste Management Limited,Tree management maintenance services, ,2029.0
 Cleanaway Waste Management Limited,Vehicle tow away and impound services, ,2026.0,151207.89,273.0,263.0,10.0,0.0,ContractMismatch
 Cleanaway Waste Management Limited,Vehicle tow away and impound services, ,2027.0,293554.27,273.0,263.0,10.0,0.0,ContractMismatch
 Cleanaway Waste Management Limited,Vehicle tow away and impound services, ,2029.0,28106.55,273.0,263.0,10.0,0.0,ContractMismatch
-Cleanaway Waste Management Limited,Waste management services, ,2025.0,36224428.91,170.40983606557376,160.01967213114753,10.0,0.3901639344262295,ContractMismatch
+Cleanaway Waste Management Limited,Waste management services, ,2025.0,36461080.89,170.25816993464053,159.86928104575162,10.0,0.3888888888888889,ContractMismatch
 Cleanaway Waste Management Limited,Waste management services, ,2026.0,36030850.84,165.59430604982205,155.39501779359432,10.0,0.199288256227758,ContractMismatch
-Cleanaway Waste Management Limited,Waste management services, ,2027.0,36395584.37,166.57823129251702,156.41156462585033,10.0,0.16666666666666666,ContractMismatch
-Cleanaway Waste Management Limited,Waste management services, ,2028.0,34225764.92,165.54255319148936,155.1950354609929,10.0,0.3475177304964539,ContractMismatch
+Cleanaway Waste Management Limited,Waste management services, ,2027.0,36595584.37,166.65084745762712,156.48474576271187,10.0,0.16610169491525423,ContractMismatch
+Cleanaway Waste Management Limited,Waste management services, ,2028.0,34331900.0,165.5017667844523,155.15547703180212,10.0,0.3462897526501767,ContractMismatch
 Cleanaway Waste Management Limited,Waste management services, ,2029.0,39054764.25,165.15673981191222,154.9153605015674,10.0,0.2413793103448276,ContractMismatch
 Cleanaway Waste Management Limited,Waste management services, ,2030.0,0.0,195.0,178.0,10.0,7.0,ContractMismatch
-Cleanaway Waste Management Limited,Waste management services,3556,2025.0,698823543.3,157.3467211658077,157.0979207392927,0.0,0.24880042651501688,WithinBounds
-Cleanaway Waste Management Limited,Waste management services,3556,2026.0,665753960.61,169.52949879785464,156.83539855742555,12.41446273349362,0.279637506935454,WithinBounds
-Cleanaway Waste Management Limited,Waste management services,3556,2027.0,679051725.75,171.83870967741936,156.54401312192454,15.0,0.2946965554948059,WithinBounds
-Cleanaway Waste Management Limited,Waste management services,3556,2028.0,666430380.03,171.84923245614036,156.578033625731,15.0,0.2711988304093567,WithinBounds
-Cleanaway Waste Management Limited,Waste management services,3556,2029.0,679766750.56,172.25165562913907,156.96348666547343,15.0,0.2881689636656524,WithinBounds
+Cleanaway Waste Management Limited,Waste management services,3556,2025.0,701466702.38,157.39270538243625,157.1448300283286,0.0,0.24787535410764872,WithinBounds
+Cleanaway Waste Management Limited,Waste management services,3556,2026.0,666921079.09,169.50516414607156,156.81206196975285,12.414238288454445,0.27886388786425675,WithinBounds
+Cleanaway Waste Management Limited,Waste management services,3556,2027.0,680539406.19,171.81785129976367,156.5239047445919,15.0,0.29394655517178697,WithinBounds
+Cleanaway Waste Management Limited,Waste management services,3556,2028.0,667684036.76,171.84302643573383,156.57119416590703,15.0,0.27183226982680037,WithinBounds
+Cleanaway Waste Management Limited,Waste management services,3556,2029.0,681841738.13,172.25995357971792,156.97250490983754,15.0,0.2874486698803785,WithinBounds
 Cleanaway Waste Management Limited,Waste management services,3556,2030.0,234576.62,176.8,160.4,15.0,1.4,UnderLower
-Menzies International (Aust) Pty Ltd,Building cleaning services, ,2025.0,34337009.49,167.1552346570397,156.82671480144404,10.0,0.3285198555956679,ContractMismatch
+Menzies International (Aust) Pty Ltd,Building cleaning services, ,2025.0,34537009.49,167.23021582733813,156.90287769784172,10.0,0.3273381294964029,ContractMismatch
 Menzies International (Aust) Pty Ltd,Building cleaning services, ,2026.0,33626367.36,168.7237762237762,158.45454545454547,10.0,0.2692307692307692,ContractMismatch
-Menzies International (Aust) Pty Ltd,Building cleaning services, ,2027.0,37343562.64,164.81879194630872,154.53691275167785,10.0,0.28187919463087246,ContractMismatch
+Menzies International (Aust) Pty Ltd,Building cleaning services, ,2027.0,37574880.05,164.7826086956522,154.50167224080266,10.0,0.2809364548494983,ContractMismatch
 Menzies International (Aust) Pty Ltd,Building cleaning services, ,2028.0,33544056.43,164.39372822299651,153.9547038327526,10.0,0.43902439024390244,ContractMismatch
-Menzies International (Aust) Pty Ltd,Building cleaning services, ,2029.0,31405650.55,165.54372623574145,155.22433460076044,10.0,0.3193916349809886,ContractMismatch
+Menzies International (Aust) Pty Ltd,Building cleaning services, ,2029.0,31605830.34,165.62878787878788,155.31060606060606,10.0,0.3181818181818182,ContractMismatch
 Menzies International (Aust) Pty Ltd,Building cleaning services, ,2030.0,0.0,195.0,178.0,10.0,7.0,ContractMismatch
-Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2025.0,665988546.33,156.97603686635944,156.6741013824885,0.0,0.30193548387096775,OverUpper
-Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2026.0,684778132.55,166.13840579710146,157.1021739130435,8.75090579710145,0.28532608695652173,OverUpper
-Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2027.0,656787806.09,172.9742626338531,157.6888972383994,15.0,0.28536539545369155,OverUpper
-Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2028.0,685644977.94,172.72990178246636,157.47526373226628,15.0,0.25463805020007274,OverUpper
-Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2029.0,680854238.6,172.50471698113208,157.21135703918722,15.0,0.2933599419448476,OverUpper
+Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2025.0,667928089.17,157.003125,156.69944852941177,0.0,0.30367647058823527,OverUpper
+Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2026.0,686043976.08,166.13159797541576,157.09291395516993,8.752711496746205,0.2859725234996385,OverUpper
+Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2027.0,658035442.13,172.95874742171387,157.6726045377836,15.0,0.2861428839302456,OverUpper
+Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2028.0,687644808.67,172.72799854835782,157.47396116857195,15.0,0.25403737978588276,OverUpper
+Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2029.0,682642171.82,172.5014471780029,157.20893632416787,15.0,0.29251085383502173,OverUpper
 Menzies International (Aust) Pty Ltd,Building cleaning services,3634,2030.0,1087132.45,172.1,156.4,15.0,0.7,UnderLower
 Menzies International (Aust) Pty Ltd,Building maintenance services, ,2025.0,200000.0,273.0,263.0,10.0,0.0,ContractMismatch
 Menzies International (Aust) Pty Ltd,Building maintenance services, ,2026.0,167489.3,258.0,248.0,10.0,0.0,ContractMismatch
@@ -293,15 +294,15 @@ National Protective Services Pty Ltd,Graffiti management and pressure cleaning s
 National Protective Services Pty Ltd,Graffiti management and pressure cleaning services, ,2029.0,85138.34,273.0,263.0,10.0,0.0,ContractMismatch
 National Protective Services Pty Ltd,Integrated security services, ,2025.0,36953068.94,165.29896907216494,154.93814432989691,10.0,0.36082474226804123,ContractMismatch
 National Protective Services Pty Ltd,Integrated security services, ,2026.0,37376862.41,167.17543859649123,156.88070175438597,10.0,0.29473684210526313,ContractMismatch
-National Protective Services Pty Ltd,Integrated security services, ,2027.0,30059157.23,163.3684210526316,153.17004048582996,10.0,0.19838056680161945,ContractMismatch
+National Protective Services Pty Ltd,Integrated security services, ,2027.0,30159157.23,163.46774193548387,153.2701612903226,10.0,0.1975806451612903,ContractMismatch
 National Protective Services Pty Ltd,Integrated security services, ,2028.0,33250684.61,165.08363636363637,154.80363636363637,10.0,0.28,ContractMismatch
 National Protective Services Pty Ltd,Integrated security services, ,2029.0,33787723.62,163.47348484848484,153.3409090909091,10.0,0.13257575757575757,ContractMismatch
 National Protective Services Pty Ltd,Integrated security services, ,2030.0,15047.84,188.0,178.0,10.0,0.0,ContractMismatch
-National Protective Services Pty Ltd,Integrated security services,3686,2025.0,678750091.08,156.474896526903,156.18643152780277,0.0,0.28846499910023393,OverUpper
-National Protective Services Pty Ltd,Integrated security services,3686,2026.0,678468869.98,156.78589420654913,156.51511335012594,0.0,0.2707808564231738,OverUpper
-National Protective Services Pty Ltd,Integrated security services,3686,2027.0,669308983.02,157.37387799963363,157.06997618611467,0.0,0.3039018135189595,OverUpper
-National Protective Services Pty Ltd,Integrated security services,3686,2028.0,687301846.13,168.01932367149757,156.9171587045983,10.82662372517445,0.2755412417248166,OverUpper
-National Protective Services Pty Ltd,Integrated security services,3686,2029.0,671889984.63,172.00734484024971,156.71428571428572,15.0,0.2930591259640103,OverUpper
+National Protective Services Pty Ltd,Integrated security services,3686,2025.0,680464961.27,156.47675462215042,156.18775803266917,0.0,0.2889965894812421,OverUpper
+National Protective Services Pty Ltd,Integrated security services,3686,2026.0,679500234.56,156.7798132183908,156.50951867816093,0.0,0.2702945402298851,OverUpper
+National Protective Services Pty Ltd,Integrated security services,3686,2027.0,671215565.81,157.36890188196602,157.06577745295084,0.0,0.30312442901516534,OverUpper
+National Protective Services Pty Ltd,Integrated security services,3686,2028.0,689371726.95,167.993217918972,156.8938068891665,10.824558272354096,0.27485275745136534,OverUpper
+National Protective Services Pty Ltd,Integrated security services,3686,2029.0,673044980.74,172.02456011730206,156.7307551319648,15.0,0.2938049853372434,OverUpper
 National Protective Services Pty Ltd,Integrated security services,3686,2030.0,2692196.46,175.11111111111111,160.11111111111111,15.0,0.0,WithinBounds
 National Protective Services Pty Ltd,Management of Active Melbourne recreation facilities, ,2026.0,361412.03,256.0,246.0,10.0,0.0,ContractMismatch
 National Protective Services Pty Ltd,Management of Active Melbourne recreation facilities, ,2027.0,33159.01,273.0,263.0,10.0,0.0,ContractMismatch
@@ -362,17 +363,17 @@ Nationwide Towing Services,Tree management maintenance services, ,2025.0,249295.
 Nationwide Towing Services,Tree management maintenance services, ,2026.0,153915.62,239.0,229.0,10.0,0.0,ContractMismatch
 Nationwide Towing Services,Tree management maintenance services, ,2028.0,435036.37,256.0,246.0,10.0,0.0,ContractMismatch
 Nationwide Towing Services,Tree management maintenance services, ,2029.0,317600.81,257.3333333333333,245.0,10.0,2.3333333333333335,ContractMismatch
-Nationwide Towing Services,Vehicle tow away and impound services, ,2025.0,33495260.16,163.4876325088339,153.28975265017667,10.0,0.1978798586572438,ContractMismatch
-Nationwide Towing Services,Vehicle tow away and impound services, ,2026.0,31366780.99,163.78623188405797,153.45652173913044,10.0,0.32971014492753625,ContractMismatch
-Nationwide Towing Services,Vehicle tow away and impound services, ,2027.0,33244573.15,164.67375886524823,154.30141843971631,10.0,0.3723404255319149,ContractMismatch
+Nationwide Towing Services,Vehicle tow away and impound services, ,2025.0,33695260.16,163.57394366197184,153.3767605633803,10.0,0.19718309859154928,ContractMismatch
+Nationwide Towing Services,Vehicle tow away and impound services, ,2026.0,31388661.919999998,163.66425992779784,153.33574007220216,10.0,0.3285198555956679,ContractMismatch
+Nationwide Towing Services,Vehicle tow away and impound services, ,2027.0,33549494.19,164.75352112676057,154.3838028169014,10.0,0.36971830985915494,ContractMismatch
 Nationwide Towing Services,Vehicle tow away and impound services, ,2028.0,31588379.51,162.708,152.456,10.0,0.252,ContractMismatch
 Nationwide Towing Services,Vehicle tow away and impound services, ,2029.0,31827468.19,162.58064516129033,152.46774193548387,10.0,0.11290322580645161,ContractMismatch
 Nationwide Towing Services,Vehicle tow away and impound services, ,2030.0,32473.44,158.0,148.0,10.0,0.0,ContractMismatch
-Nationwide Towing Services,Vehicle tow away and impound services,3585,2025.0,684032647.03,155.98015873015873,155.7049062049062,0.0,0.27525252525252525,OverUpper
-Nationwide Towing Services,Vehicle tow away and impound services,3585,2026.0,657047192.61,159.54123711340208,156.3136966126657,2.929860088365243,0.297680412371134,OverUpper
-Nationwide Towing Services,Vehicle tow away and impound services,3585,2027.0,673740021.93,171.47420237010027,156.18960802187786,15.0,0.2845943482224248,OverUpper
-Nationwide Towing Services,Vehicle tow away and impound services,3585,2028.0,687112587.36,172.1420921099607,156.8609425205284,15.0,0.2811495894323456,OverUpper
-Nationwide Towing Services,Vehicle tow away and impound services,3585,2029.0,652364814.35,170.8055608095328,155.55929638736524,15.0,0.24626442216758085,OverUpper
+Nationwide Towing Services,Vehicle tow away and impound services,3585,2025.0,685225189.89,156.00324090745409,155.72848397551314,0.0,0.27475693194094347,OverUpper
+Nationwide Towing Services,Vehicle tow away and impound services,3585,2026.0,659598384.19,159.5237483953787,156.29671740326427,2.930496974142674,0.29653401797175866,OverUpper
+Nationwide Towing Services,Vehicle tow away and impound services,3585,2027.0,675259976.35,171.50045495905368,156.21637852593267,15.0,0.2840764331210191,OverUpper
+Nationwide Towing Services,Vehicle tow away and impound services,3585,2028.0,688738459.65,172.1556267806268,156.87517806267806,15.0,0.28044871794871795,OverUpper
+Nationwide Towing Services,Vehicle tow away and impound services,3585,2029.0,654546389.52,170.78699340245052,155.5402450518379,15.0,0.2467483506126296,OverUpper
 Nationwide Towing Services,Vehicle tow away and impound services,3585,2030.0,1966200.09,181.35294117647058,166.35294117647058,15.0,0.0,WithinBounds
 Nationwide Towing Services,Waste management services, ,2025.0,209978.06,273.0,263.0,10.0,0.0,ContractMismatch
 Nationwide Towing Services,Waste management services, ,2026.0,0.0,256.0,239.0,10.0,7.0,ContractMismatch
@@ -382,16 +383,16 @@ Programmed Facility Management Pty Ltd,Building cleaning services, ,2025.0,24138
 Programmed Facility Management Pty Ltd,Building cleaning services, ,2026.0,469970.04,263.0,253.0,10.0,0.0,ContractMismatch
 Programmed Facility Management Pty Ltd,Building cleaning services, ,2027.0,225389.69,273.0,263.0,10.0,0.0,ContractMismatch
 Programmed Facility Management Pty Ltd,Building cleaning services, ,2029.0,94855.47,247.5,234.0,10.0,3.5,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services, ,2025.0,32967857.98,162.44485294117646,152.16176470588235,10.0,0.28308823529411764,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services, ,2026.0,35695720.1,166.6007326007326,156.2930402930403,10.0,0.3076923076923077,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services, ,2027.0,31993745.06,168.01865671641792,157.67910447761193,10.0,0.33955223880597013,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services, ,2028.0,33364212.83,162.6764705882353,152.49632352941177,10.0,0.1801470588235294,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services, ,2029.0,33523598.99,168.5735294117647,158.34191176470588,10.0,0.23161764705882354,ContractMismatch
-Programmed Facility Management Pty Ltd,Building maintenance services,3630,2025.0,688538951.43,157.35264573991032,157.0801793721973,0.0,0.2724663677130045,OverUpper
-Programmed Facility Management Pty Ltd,Building maintenance services,3630,2026.0,664810161.76,161.87858885344343,156.62131732032276,4.977481703884406,0.27978982923625445,OverUpper
-Programmed Facility Management Pty Ltd,Building maintenance services,3630,2027.0,686126062.42,172.3534420289855,157.1036231884058,15.0,0.24981884057971016,OverUpper
-Programmed Facility Management Pty Ltd,Building maintenance services,3630,2028.0,688189950.42,172.14331266607618,156.86926483613817,15.0,0.27404782993799826,OverUpper
-Programmed Facility Management Pty Ltd,Building maintenance services,3630,2029.0,681944032.69,172.408600215905,157.1453760345448,15.0,0.26322418136020154,OverUpper
+Programmed Facility Management Pty Ltd,Building maintenance services, ,2025.0,33067857.98,162.45054945054946,152.16849816849816,10.0,0.28205128205128205,ContractMismatch
+Programmed Facility Management Pty Ltd,Building maintenance services, ,2026.0,35734470.02,166.37226277372264,156.06569343065692,10.0,0.30656934306569344,ContractMismatch
+Programmed Facility Management Pty Ltd,Building maintenance services, ,2027.0,32109131.86,168.00371747211895,157.6654275092937,10.0,0.3382899628252788,ContractMismatch
+Programmed Facility Management Pty Ltd,Building maintenance services, ,2028.0,33389191.76,162.64468864468864,152.46520146520146,10.0,0.1794871794871795,ContractMismatch
+Programmed Facility Management Pty Ltd,Building maintenance services, ,2029.0,33566854.59,168.64468864468864,158.41391941391942,10.0,0.23076923076923078,ContractMismatch
+Programmed Facility Management Pty Ltd,Building maintenance services,3630,2025.0,689976392.61,157.34967788117393,157.07659269863996,0.0,0.27308518253400144,OverUpper
+Programmed Facility Management Pty Ltd,Building maintenance services,3630,2026.0,666824736.33,161.85981658244432,156.60434212988957,4.973797492045668,0.2816769605090773,OverUpper
+Programmed Facility Management Pty Ltd,Building maintenance services,3630,2027.0,688578269.4,172.35956678700362,157.10938628158846,15.0,0.25018050541516246,OverUpper
+Programmed Facility Management Pty Ltd,Building maintenance services,3630,2028.0,691450366.47,172.11721094439542,156.84289496910856,15.0,0.2743159752868491,OverUpper
+Programmed Facility Management Pty Ltd,Building maintenance services,3630,2029.0,683862491.92,172.40857706800645,157.14480531132244,15.0,0.2637717566840122,OverUpper
 Programmed Facility Management Pty Ltd,Building maintenance services,3630,2030.0,1057415.57,183.06666666666666,167.6,15.0,0.4666666666666667,UnderLower
 Programmed Facility Management Pty Ltd,Civil infrastructure services, ,2025.0,136470.17,273.0,263.0,10.0,0.0,ContractMismatch
 Programmed Facility Management Pty Ltd,Civil infrastructure services, ,2026.0,343600.07999999996,241.0,231.0,10.0,0.0,ContractMismatch
@@ -460,7 +461,7 @@ Reino International Pty Ltd T/A Duncan Solutions,Management of Active Melbourne 
 Reino International Pty Ltd T/A Duncan Solutions,Melbourne Town Hall venue management, ,2025.0,98241.55,273.0,263.0,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Melbourne Town Hall venue management, ,2026.0,22438.2,273.0,263.0,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Melbourne Town Hall venue management, ,2029.0,262238.93,244.0,234.0,10.0,0.0,ContractMismatch
-Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region 1, ,2025.0,18918.16,273.0,263.0,10.0,0.0,ContractMismatch
+Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region 1, ,2025.0,120972.57,273.0,263.0,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region 1, ,2026.0,157589.11,266.5,256.5,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region 1, ,2027.0,37213.59,273.0,263.0,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region 1, ,2028.0,520323.37,255.0,245.0,10.0,0.0,ContractMismatch
@@ -471,14 +472,14 @@ Reino International Pty Ltd T/A Duncan Solutions,Open spaces management - region
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2025.0,36059074.57,163.55518394648828,153.3210702341137,10.0,0.23411371237458195,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2026.0,28643862.64,168.53617021276597,158.23829787234044,10.0,0.2978723404255319,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2027.0,33581879.46,165.23958333333334,154.99652777777777,10.0,0.24305555555555555,ContractMismatch
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2028.0,37317231.12,167.3920265780731,157.11295681063123,10.0,0.27906976744186046,ContractMismatch
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2028.0,37553268.05,167.41584158415841,157.13861386138615,10.0,0.27722772277227725,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2029.0,37896189.33,165.49659863945578,155.30612244897958,10.0,0.19047619047619047,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services, ,2030.0,114082.05,158.0,148.0,10.0,0.0,ContractMismatch
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2025.0,687244654.47,157.67419588001445,157.3756776292013,0.0,0.29851825081315503,OverUpper
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2026.0,674991081.73,170.5095050215208,157.85168579626972,12.350251076040172,0.30756814921090386,OverUpper
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2027.0,674829987.37,172.60794535322668,157.30595002696387,15.0,0.30199532626280784,OverUpper
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2028.0,697256703.23,172.75971731448763,157.48144876325088,15.0,0.2782685512367491,OverUpper
-Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2029.0,697236944.09,173.14717314487632,157.84540636042402,15.0,0.3017667844522968,OverUpper
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2025.0,688554367.01,157.69816083663903,157.3990263252795,0.0,0.2991345113595384,OverUpper
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2026.0,676681191.79,170.50689099695722,157.84446035439413,12.35546805083229,0.30696259173080365,OverUpper
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2027.0,676470529.5,172.6220190066344,157.31952662721895,15.0,0.3024923794154563,OverUpper
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2028.0,698750649.55,172.75960521677828,157.48202326401127,15.0,0.2775819527670074,OverUpper
+Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2029.0,698553984.31,173.12061364838652,157.81819784870393,15.0,0.3024157996825957,OverUpper
 Reino International Pty Ltd T/A Duncan Solutions,Parking technology services,3623,2030.0,900735.05,155.66666666666666,140.66666666666666,15.0,0.0,UnderLower
 Reino International Pty Ltd T/A Duncan Solutions,Street cleaning, ,2025.0,328954.08,273.0,263.0,10.0,0.0,ContractMismatch
 Reino International Pty Ltd T/A Duncan Solutions,Street cleaning, ,2028.0,346970.26,261.0,251.0,10.0,0.0,ContractMismatch
@@ -521,13 +522,13 @@ SERCO,Open spaces management - region 2, ,2025.0,33489776.01,161.33834586466165,
 SERCO,Open spaces management - region 2, ,2026.0,34887566.72,160.86021505376345,150.53405017921148,10.0,0.32616487455197135,ContractMismatch
 SERCO,Open spaces management - region 2, ,2027.0,35680532.57,158.22184300341297,148.00682593856655,10.0,0.2150170648464164,ContractMismatch
 SERCO,Open spaces management - region 2, ,2028.0,31938255.53,159.74906367041197,149.43445692883896,10.0,0.3146067415730337,ContractMismatch
-SERCO,Open spaces management - region 2, ,2029.0,36812428.19,159.87142857142857,149.59642857142856,10.0,0.275,ContractMismatch
+SERCO,Open spaces management - region 2, ,2029.0,37179236.36,160.19434628975264,149.89752650176678,10.0,0.2968197879858657,ContractMismatch
 SERCO,Open spaces management - region 2, ,2030.0,228719.0,130.0,120.0,10.0,0.0,ContractMismatch
-SERCO,Open spaces management - region 2,3677,2025.0,680635741.43,150.04758445332365,149.79077370141664,0.0,0.2568107519070105,OverUpper
-SERCO,Open spaces management - region 2,3677,2026.0,677984921.61,150.92985644194076,150.63856078502636,0.0,0.29129565691441034,OverUpper
-SERCO,Open spaces management - region 2,3677,2027.0,683238893.5,150.3509789702683,150.06417693981146,0.0,0.2868020304568528,OverUpper
-SERCO,Open spaces management - region 2,3677,2028.0,679082639.13,150.3997480201584,150.11807055435565,0.017098632109431244,0.26457883369330454,OverUpper
-SERCO,Open spaces management - region 2,3677,2029.0,677163224.13,162.92342752962625,150.01257976299,12.613491340018232,0.29735642661804923,OverUpper
+SERCO,Open spaces management - region 2,3677,2025.0,683021521.29,150.06226244343893,149.80633484162897,0.0,0.2559276018099548,OverUpper
+SERCO,Open spaces management - region 2,3677,2026.0,679654168.15,150.941837289364,150.64884942924442,0.0,0.2929878601195869,OverUpper
+SERCO,Open spaces management - region 2,3677,2027.0,684656563.15,150.35402714932127,150.0676923076923,0.0,0.2863348416289593,OverUpper
+SERCO,Open spaces management - region 2,3677,2028.0,680237282.04,150.39493079273774,150.1136077655941,0.01707711666367068,0.2642459104799569,OverUpper
+SERCO,Open spaces management - region 2,3677,2029.0,679145335.51,162.92184660123593,150.0099963649582,12.615412577244639,0.2964376590330789,OverUpper
 SERCO,Open spaces management - region 2,3677,2030.0,1936304.59,169.52941176470588,154.11764705882354,15.0,0.4117647058823529,UnderLower
 SERCO,Parking technology services, ,2025.0,88541.54,239.0,229.0,10.0,0.0,ContractMismatch
 SERCO,Parking technology services, ,2026.0,225158.52,229.0,219.0,10.0,0.0,ContractMismatch
@@ -566,17 +567,17 @@ Showtime Event Group Pty Ltd,Management of Active Melbourne recreation facilitie
 Showtime Event Group Pty Ltd,Management of Active Melbourne recreation facilities, ,2026.0,125587.01000000001,241.0,231.0,10.0,0.0,ContractMismatch
 Showtime Event Group Pty Ltd,Management of Active Melbourne recreation facilities, ,2027.0,358140.55,239.0,229.0,10.0,0.0,ContractMismatch
 Showtime Event Group Pty Ltd,Management of Active Melbourne recreation facilities, ,2028.0,395222.56,237.0,227.0,10.0,0.0,ContractMismatch
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2025.0,33680583.4,165.13148788927336,154.9134948096886,10.0,0.2179930795847751,ContractMismatch
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2025.0,33873855.02,165.2103448275862,154.99310344827586,10.0,0.21724137931034482,ContractMismatch
 Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2026.0,38085984.92,165.1346153846154,154.77564102564102,10.0,0.358974358974359,ContractMismatch
 Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2027.0,30432872.1,163.72519083969465,153.37786259541986,10.0,0.3473282442748092,ContractMismatch
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2028.0,30835838.669999998,166.66015625,156.359375,10.0,0.30078125,ContractMismatch
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2028.0,30860525.77,166.51750972762645,156.21789883268482,10.0,0.29961089494163423,ContractMismatch
 Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2029.0,36376157.07,165.020979020979,154.82517482517483,10.0,0.1958041958041958,ContractMismatch
 Showtime Event Group Pty Ltd,Melbourne Town Hall venue management, ,2030.0,196204.54,154.0,144.0,10.0,0.0,ContractMismatch
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2025.0,663942665.45,157.13447834825507,156.8364699433583,0.0,0.29800840489676594,OverUpper
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2026.0,672730803.24,157.012832263978,156.72923923006417,0.0,0.2835930339138405,OverUpper
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2027.0,685007797.69,156.57411424439624,156.31218365871294,0.0,0.2619305856832972,OverUpper
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2028.0,687919336.85,157.1317494600432,156.8394528437725,0.0,0.29229661627069836,OverUpper
-Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2029.0,692397033.98,165.5503654840435,156.48636120520592,8.801925476912105,0.2620788019254769,OverUpper
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2025.0,665364264.4,157.1349134001823,156.83755697356426,0.0,0.29735642661804923,OverUpper
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2026.0,674162465.12,156.99871959026888,156.7144686299616,0.0,0.28425096030729835,OverUpper
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2027.0,686262059.78,156.55894565806102,156.29734609135224,0.0,0.2615995667087922,OverUpper
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2028.0,688927330.23,157.1214516708588,156.8296802012217,0.0,0.2917714696370823,OverUpper
+Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2029.0,693982058.71,165.54666666666665,156.48533333333333,8.8,0.2613333333333333,OverUpper
 Showtime Event Group Pty Ltd,Melbourne Town Hall venue management,3670,2030.0,1965660.6800000002,171.13333333333333,156.13333333333333,15.0,0.0,WithinBounds
 Showtime Event Group Pty Ltd,Open spaces management - region 1, ,2026.0,393528.89,243.66666666666666,233.66666666666666,10.0,0.0,ContractMismatch
 Showtime Event Group Pty Ltd,Open spaces management - region 1, ,2029.0,200501.11,241.0,231.0,10.0,0.0,ContractMismatch
@@ -631,16 +632,16 @@ Spotless Facility Services Pty Ltd,Parking technology services, ,2025.0,277155.5
 Spotless Facility Services Pty Ltd,Parking technology services, ,2026.0,249516.03,239.0,229.0,10.0,0.0,ContractMismatch
 Spotless Facility Services Pty Ltd,Parking technology services, ,2028.0,342526.18,240.33333333333334,230.33333333333334,10.0,0.0,ContractMismatch
 Spotless Facility Services Pty Ltd,Parking technology services, ,2029.0,17218.15,209.0,199.0,10.0,0.0,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning, ,2025.0,32556536.15,168.0625,157.77941176470588,10.0,0.28308823529411764,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning, ,2026.0,32022900.75,165.33333333333334,155.13888888888889,10.0,0.19444444444444445,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning, ,2027.0,29161998.89,167.43032786885246,157.2295081967213,10.0,0.20081967213114754,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning, ,2028.0,35261537.24,166.22743682310468,156.0,10.0,0.22743682310469315,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning, ,2029.0,32568242.5,165.52747252747253,155.14285714285714,10.0,0.38461538461538464,ContractMismatch
-Spotless Facility Services Pty Ltd,Street cleaning,3669,2025.0,671880324.09,156.44729605866178,156.19578368469294,0.0,0.2515123739688359,WithinBounds
-Spotless Facility Services Pty Ltd,Street cleaning,3669,2026.0,674548788.62,156.998720526412,156.71211844269786,0.0,0.28660208371412904,WithinBounds
-Spotless Facility Services Pty Ltd,Street cleaning,3669,2027.0,677232418.36,156.82901648252127,156.52979532693354,0.0,0.29922115558775586,WithinBounds
-Spotless Facility Services Pty Ltd,Street cleaning,3669,2028.0,685729890.2,157.30010853835023,157.01356729377713,0.011758321273516642,0.27478292329956583,WithinBounds
-Spotless Facility Services Pty Ltd,Street cleaning,3669,2029.0,686253747.98,169.28678974726654,156.49417458325865,12.535400609428214,0.2572145545796738,WithinBounds
+Spotless Facility Services Pty Ltd,Street cleaning, ,2025.0,32696731.38,168.13553113553112,157.85347985347985,10.0,0.28205128205128205,ContractMismatch
+Spotless Facility Services Pty Ltd,Street cleaning, ,2026.0,32211100.2,165.19367588932806,155.0,10.0,0.19367588932806323,ContractMismatch
+Spotless Facility Services Pty Ltd,Street cleaning, ,2027.0,29543819.9,167.45934959349594,157.260162601626,10.0,0.1991869918699187,ContractMismatch
+Spotless Facility Services Pty Ltd,Street cleaning, ,2028.0,35353395.57,166.21942446043167,155.9928057553957,10.0,0.22661870503597123,ContractMismatch
+Spotless Facility Services Pty Ltd,Street cleaning, ,2029.0,32607710.94,165.37591240875912,154.992700729927,10.0,0.38321167883211676,ContractMismatch
+Spotless Facility Services Pty Ltd,Street cleaning,3669,2025.0,674312625.37,156.45622372509595,156.20288795467008,0.0,0.2533357704258819,WithinBounds
+Spotless Facility Services Pty Ltd,Street cleaning,3669,2026.0,675887982.1,157.0297282509575,156.74375341966078,0.0,0.28597483129673534,WithinBounds
+Spotless Facility Services Pty Ltd,Street cleaning,3669,2027.0,678641193.48,156.81709741550696,156.5185252123622,0.0,0.29857220314476773,WithinBounds
+Spotless Facility Services Pty Ltd,Street cleaning,3669,2028.0,686851875.29,157.3139555876512,157.02671962448096,0.011734970211229464,0.27550099295901787,WithinBounds
+Spotless Facility Services Pty Ltd,Street cleaning,3669,2029.0,687631715.23,169.27383294580576,156.47701663387588,12.53890180647469,0.25791450545519584,WithinBounds
 Spotless Facility Services Pty Ltd,Street cleaning,3669,2030.0,2509855.7600000002,166.2,151.2,15.0,0.0,UnderLower
 Spotless Facility Services Pty Ltd,Tree management maintenance services, ,2027.0,123308.24,239.0,229.0,10.0,0.0,ContractMismatch
 Spotless Facility Services Pty Ltd,Tree management maintenance services, ,2028.0,241985.06,209.0,199.0,10.0,0.0,ContractMismatch
@@ -668,17 +669,17 @@ Victorian YMCA Community Programming Pty Ltd,Graffiti management and pressure cl
 Victorian YMCA Community Programming Pty Ltd,Integrated security services, ,2025.0,512786.86,224.6,214.6,10.0,0.0,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Integrated security services, ,2026.0,310130.95999999996,273.0,263.0,10.0,0.0,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Integrated security services, ,2028.0,90847.21,243.0,233.0,10.0,0.0,ContractMismatch
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2025.0,33722727.88,169.06049822064057,158.83629893238435,10.0,0.22419928825622776,ContractMismatch
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2025.0,33772400.07,169.12765957446808,158.90425531914894,10.0,0.22340425531914893,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2026.0,31091501.07,168.06614785992218,157.79377431906616,10.0,0.2723735408560311,ContractMismatch
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2027.0,29742652.19,168.11020408163265,157.73877551020408,10.0,0.37142857142857144,ContractMismatch
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2028.0,36290332.14,167.58275862068965,157.3655172413793,10.0,0.21724137931034482,ContractMismatch
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2027.0,29832897.72,168.1910569105691,157.8211382113821,10.0,0.3699186991869919,ContractMismatch
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2028.0,36458563.79,167.65292096219932,157.43642611683848,10.0,0.21649484536082475,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2029.0,36264742.45,166.92857142857142,156.66666666666666,10.0,0.2619047619047619,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities, ,2030.0,227071.21,188.0,178.0,10.0,0.0,ContractMismatch
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2025.0,686843499.19,158.21915351506456,157.93669296987088,0.0,0.28246054519368724,OverUpper
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2026.0,685618556.38,158.61025179856114,158.33327338129496,0.0,0.27697841726618705,OverUpper
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2027.0,676215044.49,167.06627155172413,157.9992816091954,8.790409482758621,0.2765804597701149,OverUpper
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2028.0,676377513.51,173.7542357442157,158.4583712880306,15.0,0.2958644561850975,OverUpper
-Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2029.0,671926599.26,173.87470534904804,158.60562103354488,15.0,0.2690843155031732,OverUpper
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2025.0,688219732.42,158.20093039899803,157.91787439613526,0.0,0.28305600286276617,OverUpper
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2026.0,686951258.11,158.60387861375472,158.32734781827978,0.0,0.27653079547495063,OverUpper
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2027.0,678015761.86,167.06321633237823,157.993553008596,8.79387535816619,0.27578796561604585,OverUpper
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2028.0,677488334.92,173.78328792007267,158.48319709355133,15.0,0.3000908265213442,OverUpper
+Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2029.0,673480743.66,173.8801518438178,158.60809833694867,15.0,0.2720535068691251,OverUpper
 Victorian YMCA Community Programming Pty Ltd,Management of Active Melbourne recreation facilities,3615,2030.0,1527972.24,173.23076923076923,157.69230769230768,15.0,0.5384615384615384,WithinBounds
 Victorian YMCA Community Programming Pty Ltd,Melbourne Town Hall venue management, ,2025.0,230148.48,239.0,229.0,10.0,0.0,ContractMismatch
 Victorian YMCA Community Programming Pty Ltd,Melbourne Town Hall venue management, ,2029.0,73089.1,273.0,263.0,10.0,0.0,ContractMismatch
